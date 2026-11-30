@@ -17,6 +17,7 @@ Send the oxygen to an [ref=stellaris:machines/oxygen]Oxygen Distributor[ref] to 
 
 
 ## Stats :
+
 - Power Consumption : 75 FE/t while running 
 - Water Consumption : 10 mB/t 
 - Hydrogen Production : 10 mB/t 

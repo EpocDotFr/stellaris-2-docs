@@ -13,6 +13,7 @@ They also do not need oxygen and cannot catch the infection.
 
 
 Stats : 
+
 - Health : 20.0 
 - Speed : 0.5 
 - Follow Range : 48.0

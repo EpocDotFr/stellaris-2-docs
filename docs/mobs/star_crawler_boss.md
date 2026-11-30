@@ -25,6 +25,7 @@ There is no safe range. There are only trades.
 
 
 ## Stats :
+
 - Health : 400.0 
 - Speed : 0.25 
 - Armor : 8.0 

@@ -9,6 +9,7 @@ The [ref=stellaris:planets/gravity]gravity[ref] of the Moon is 1.62 m/s², which
 Former space companies describes the Moon as lifeless and barren, but our astronauts have discovered that the Moon is full of resources and life... But not the nice kind of life.
 
 Here is a list of the Moon's creatures:
+
 - [ref=stellaris:mobs/parasite]Lunar Parasite[ref]
 - [ref=stellaris:mobs/luna_shadow]Lunar Shadow[ref]
 - [ref=stellaris:mobs/parasite_villager]Parasite Villager[ref]
@@ -20,6 +21,7 @@ Here is a list of the Moon's creatures:
 
 
 But, if humanity went to the Moon, it is because of its resources.
+
 - [ref=stellaris:items/titanium]Titanium[ref]
 - [ref=stellaris:items/desh]Desh[ref] (The only place in the whole galaxy where it can be found)
 - Iron

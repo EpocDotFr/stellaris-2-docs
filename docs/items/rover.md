@@ -16,6 +16,7 @@ To pick it back up, hit the empty rover while sneaking. It keeps its fuel and mo
 ## Modules
 
 Install modules at the [ref=stellaris:machines/engineering_station]Engineering Station[ref], in the Upgrade Station tab. The rover shares two of the [ref=stellaris:rocket/rocket_modules]Rocket Modules[ref] and has two of its own, all found in the chests of Moon Spheres. 
+
 - **Cargo Module** : adds 2 more rows of inventory. 
 - **Hydrogen Motor** : switches the engine over to hydrogen instead of diesel. 
 - **Rover Tank Module** : doubles the fuel tank, from 3 000 to 6 000 mB. 
@@ -26,6 +27,7 @@ Note that the tank only holds one kind of fuel at a time. **Empty it** before sw
 
 
 Stats : 
+
 - Base Tank : 3 000 mB of Diesel
 - Consumption : 1 mB every 25 blocks driven 
 - Base Inventory : 1 row, up to 3 rows with the cargo module

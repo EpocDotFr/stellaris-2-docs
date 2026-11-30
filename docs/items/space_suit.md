@@ -5,6 +5,7 @@ The Space Suit is what keeps you alive **beyond Earth**. Anywhere without breath
 [item=stellaris:space_suit_chestplate]
 
 A full set is made of four pieces : 
+
 - Helmet 
 - Chestplate 
 - Leggings 
@@ -34,6 +35,7 @@ Install modules at the [ref=stellaris:machines/engineering_station]Engineering S
 ## Helmet
 
 
+
 - [ref=stellaris:items/oxygen_module]Oxygen Module[ref]
 - Oil Finder module, three tiers : scans 5 x 5, 3 x 3 or 1 x 1 chunks around you and shows the total [ref=stellaris:items/oil]Oil[ref] on screen. A wider scan drains the helmet's energy faster, a narrower one tells you precisely which chunk to drill. 
 - Night Vision module : see in the dark. It runs off the helmet's battery, so it competes with the Oil Finder for power and switches itself off when the battery is flat. 
@@ -41,12 +43,15 @@ Install modules at the [ref=stellaris:machines/engineering_station]Engineering S
 Charge the helmet by placing it in the output slot of a [ref=stellaris:machines/power_bank]Power Bank[ref]. 
 
 ## Chestplate
+
 - Diesel tank module, three tiers : 1 000, 2 000 or 3 000 mB. 
 - Hydrogen tank module, three tiers : 1 000, 2 000 or 3 000 mB. 
 These carry the fuel your boots burn. 
 
 ## Boots
+
 - Jet module, three tiers : lets you fly. Tier 1 burns 8 mB of fuel per second and climbs at 0.35 blocks per tick, tier 2 burns 5 and climbs at 0.5, tier 3 burns 3 and climbs at 0.7. Higher tiers both last longer and fly better. 
 
 ## Any piece
+
 - Damage Protection module, three tiers : gives that piece the armor of iron, diamond or netherite. Each module covers a single piece, so a full set takes four.

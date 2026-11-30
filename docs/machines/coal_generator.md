@@ -17,6 +17,7 @@ Accepted fuels : Coal, Charcoal and Blocks of Coal.
 
 
 ## Stats :
+
 - Power Output : 45 FE/t 
 - Internal Buffer : 720 000 FE 
 - 1 Coal or Charcoal burns for about 533 ticks, so roughly 24 000 FE 

@@ -9,6 +9,7 @@ Craft it with eight [ref=stellaris:items/titanium]Titanium Plating Blocks[ref] i
 To place a rocket, right-click the center of the pad with the [ref=stellaris:rocket/rocket]Rocket[ref] in hand. 
 
 The pad accepts two upgrades, both installed by right-clicking the center of the pad with the item in hand : 
+
 - [ref=stellaris:rocket/launch_pad_towers]Launch Pad Towers[ref]. 
 - An [ref=stellaris:machines/antenna]Antenna[ref], which registers the pad as a landing waypoint. 
 

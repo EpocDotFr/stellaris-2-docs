@@ -29,6 +29,7 @@ The rocket accepts modules, installed in the Upgrade tab of the Engineering Stat
 
 
 Stats : 
+
 - Tank Capacity : 3 000 mB 
 - Fuel per Launch : 1 000 mB 
 - Countdown : 10 seconds 

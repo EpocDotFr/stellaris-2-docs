@@ -6,6 +6,7 @@ import re
 logging.basicConfig(level=logging.INFO)
 
 heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+)\*{2} *$', re.MULTILINE)
+first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
 
 
 def run() -> None:
@@ -40,6 +41,7 @@ def run() -> None:
         title = metadata.get('title')
 
         content = heading_2_regex.sub(r'## \g<text>', raw_content)
+        content = first_list_item_regex.sub(r'\g<prev_line>\n\n\g<first_item>', content)
 
         with open(dest_filename, 'w') as f:
             f.write(f'# {title}\n\n{content}')

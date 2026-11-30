@@ -25,6 +25,7 @@ Feed the filled cell to the [ref=stellaris:machines/laboratory]Laboratory[ref] a
 ## Step 3 - Craft
 
 In the Laboratory's Vaccine tab, combine : 
+
 - A Honey Bottle 
 - A Blue Plasma 
 - A Lunar Parasite Tooth 

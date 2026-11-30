@@ -5,6 +5,7 @@ Gravity is not the same everywhere, and it is one of the first things you will n
 [item=stellaris:gravity_manipulator]
 
 Each world pulls with its own strength, given in m/s² : 
+
 - [ref=stellaris:planets/earth]Earth[ref] : 9.81 
 - [ref=stellaris:planets/moon]The Moon[ref] : 1.62, about six times weaker 
 - Earth Orbit : 0.5
@@ -14,6 +15,7 @@ Each world pulls with its own strength, given in m/s² :
 ## What changes
 
 Gravity is not only a jump height. Three things move together when it drops : 
+
 - You accelerate downwards more slowly, so you jump higher and hang in the air longer. 
 - You can fall further before you take any damage at all. 
 - What damage a fall does deal is reduced.

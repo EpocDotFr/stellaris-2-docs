@@ -19,6 +19,7 @@ That has one consequence worth remembering : a machine keeps running for a while
 ## Making it
 
 Four generators, in rough order of how much trouble they are : 
+
 - [ref=stellaris:machines/solar_panel]Solar Panel[ref] : 15 FE/t, and only while the sun is on it. 
 - [ref=stellaris:machines/star_light_panel]Star Light Panel[ref] : 15 FE/t, the version that works out in space. 
 - [ref=stellaris:machines/coal_generator]Coal Generator[ref] : 45 FE/t, burning coal. 

@@ -17,6 +17,7 @@ Every 1.5 seconds it infects every living creature within 4 blocks, whether it h
 ## Attacks
 
 It has three attack variants, and all of them apply Weakness and the infection : 
+
 - Claw : a straight melee hit. 
 - Tentacle : adds Slowness for 3 seconds. 
 - Spit : splashes everyone within about 2 blocks of the target. 
@@ -26,6 +27,7 @@ Only a [ref=stellaris:items/vaccine]Vaccine[ref] makes you immune to all of it.
 
 
 Stats : 
+
 - Health : 44.0 
 - Speed : 0.31 
 - Damage : 7.0 

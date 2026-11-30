@@ -13,5 +13,6 @@ After the landing the lander stays on the ground as a container holding the rock
 
 
 Stats : 
+
 - Inventory : 30 slots 
 - Explosion Power : 10, unless an autopilot is installed

@@ -16,6 +16,7 @@ Nuggets, blocks, plating blocks, slabs, stairs and pillars all exist, and eight 
 ## Titanium tools
 
 A full tool set can be forged from it, sitting between iron and diamond. 
+
 - Durability : 1 200 
 - Mining Speed : 6.0 
 - Attack Bonus : 2.0 

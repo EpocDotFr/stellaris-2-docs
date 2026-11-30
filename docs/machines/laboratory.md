@@ -17,6 +17,7 @@ Kill [ref=stellaris:mobs/parasite]Lunar Parasites[ref] yourself to collect Paras
 Put the filled cell in the Laboratory and press Research. The analysis takes 30 seconds and **empties the cell whether it succeeds or not**, so the more parasites you loaded, the better your odds. 
 
 Research has six stages. Each successful stage gives you an SD card with a piece of the story, readable on your [ref=stellaris:items/tablet]Tablet[ref]. Roughly what a single run needs for a sure result : 
+
 - Reaching stage 0 : 1 parasite 
 - Reaching stage 1 : 100 parasites 
 - Reaching stage 2 : 200 parasites 

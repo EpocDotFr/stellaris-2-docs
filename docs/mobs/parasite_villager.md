@@ -23,6 +23,7 @@ They do not spawn randomly on the Moon : you will meet them inside Moon villages
 
 
 Stats : 
+
 - Health : 26.0 
 - Speed : 0.28 
 - Damage : 4.0 

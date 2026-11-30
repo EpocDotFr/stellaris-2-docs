@@ -19,6 +19,7 @@ A can is not one meal : keep adding food to the same can until it reaches its nu
 
 
 ## Stats :
+
 - Power Consumption : 1 500 FE per can 
 - Canning Time : 20 ticks per point of nutrition of the food 
 - Water Produced : 100 mB per can 

@@ -27,12 +27,14 @@ Its ray is the thing that kills. A shield turned into the beam takes barely a qu
 
 
 ## Drops
+
 - 4 to 8 Lunar Parasite Teeth 
 - 8 to 16 Amethyst Shards
 
 
 
 ## Stats :
+
 - Health : 550.0 
 - Damage : 14.0, doubled while enraged 
 - Speed : 0.23 

@@ -13,6 +13,7 @@ It only spawns in the forest biomes of the Moon, and the light level does not st
 
 
 Stats : 
+
 - Health : 34.0 
 - Speed : 0.26 
 - Damage : 6.0 

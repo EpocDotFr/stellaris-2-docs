@@ -13,6 +13,7 @@ Filled with water, it is also the easiest way to eat [ref=stellaris:items/cans]C
 
 
 Stats : 
+
 - Capacity : 3 000 mB 
 
 It is one of The Stellar Company's greatest successes. Who needs buckets these days?

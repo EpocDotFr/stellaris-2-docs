@@ -18,6 +18,7 @@ If several manipulators sit in the same chunk, their corrections are averaged.
 
 
 ## Stats :
+
 - Power Consumption : 15 FE/t 
 - Gravity Range : 0 to 20 
 - Area : the chunk the machine is in 
