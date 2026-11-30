@@ -30,10 +30,15 @@ def run() -> None:
             met[0].strip(): met[1].strip() for met in metadata_items
         }
 
-        print(metadata)
-        print(raw_content)
+        dest_filename = Path(docs_dir, *filename.parts[-2:])
 
-        break
+        dest_filename.parent.mkdir(parents=True, exist_ok=True)
+
+        title = metadata.get('title')
+
+        with open(dest_filename, 'w') as f:
+            f.write(f'# {title}\n\n{raw_content}')
+
 
 if __name__ == '__main__':
     run()
