@@ -3,6 +3,7 @@
 Because docs of the Minecraft mod [Stellaris 2](https://github.com/st0x0ef/stellaris-2.0) should not solely be
 accessible in-game.
 
+[Read the docs](https://epocdotfr.github.io/stellaris-2-docs/)
 
 ## Prerequisites
 
@@ -13,3 +14,5 @@ accessible in-game.
 
   1. Clone this repo, including submodules (`--recurse-submodules`)
   2. `pipenv install`
+  3. `pipenv run generate`
+  4. `pipenv run zensical serve`
