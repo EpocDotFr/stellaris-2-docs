@@ -2,7 +2,7 @@
 
 The Cargo Unloader empties a lander for you, so you never have to climb into the wreck after a landing.
 
-[image=stellaris:textures/wiki/rendered_blocks/cargo_unloader width=96 height=96]
+![](../images/rendered_blocks/cargo_unloader.png){ width="96" height="96" }
 
 
 

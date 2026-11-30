@@ -2,7 +2,7 @@
 
 The Fluid Tank is used to store any kind of fluid.
 
-[image=stellaris:textures/wiki/rendered_blocks/fluid_tank width=96 height=96]
+![](../images/rendered_blocks/fluid_tank.png){ width="96" height="96" }
 
 
 

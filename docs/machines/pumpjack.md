@@ -2,7 +2,7 @@
 
 The Pumpjack extracts [Oil](../items/oil.md) out of the ground. It is an essential machine for space exploration, since oil is what becomes the fuel that lifts your rocket.
 
-[image=stellaris:textures/wiki/rendered_blocks/pumpjack width=96 height=96]
+![](../images/rendered_blocks/pumpjack.png){ width="96" height="96" }
 
 
 

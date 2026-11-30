@@ -2,7 +2,7 @@
 
 The Solar Panel is a basic power generator that runs on sunlight. It never needs refueling, which makes it the most convenient generator for a permanent base.
 
-[image=stellaris:textures/wiki/rendered_blocks/solar_panel width=96 height=96]
+![](../images/rendered_blocks/solar_panel.png){ width="96" height="96" }
 
 
 

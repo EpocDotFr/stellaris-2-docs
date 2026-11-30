@@ -8,5 +8,5 @@ on one screen while playing on another; and being able to share content with a f
 
 ## Credits
 
-All this documentation's contents and illustrations are made by [st0x0ef](https://github.com/st0x0ef) and
+All this documentation's contents are made by [st0x0ef](https://github.com/st0x0ef) and
 [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License).

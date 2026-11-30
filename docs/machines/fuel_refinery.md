@@ -2,7 +2,7 @@
 
 The Fuel Refinery is the machine that turns [Oil](../items/oil.md) into the two fuels of the mod.
 
-[image=stellaris:textures/wiki/rendered_blocks/fuel_refinery width=96 height=96]
+![](../images/rendered_blocks/fuel_refinery.png){ width="96" height="96" }
 
 
 

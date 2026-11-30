@@ -2,7 +2,7 @@
 
 The Power Bank is used to store energy.
 
-[image=stellaris:textures/wiki/rendered_blocks/power_bank width=96 height=96]
+![](../images/rendered_blocks/power_bank.png){ width="96" height="96" }
 
 
 

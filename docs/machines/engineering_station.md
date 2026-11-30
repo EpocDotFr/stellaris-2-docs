@@ -2,7 +2,7 @@
 
 The Engineering Station is the workbench of the whole mod. Everything you fly, drive or wear is built or upgraded here.
 
-[image=stellaris:textures/wiki/rendered_blocks/engineering_station width=96 height=96]
+![](../images/rendered_blocks/engineering_station.png){ width="96" height="96" }
 
 It has three tabs. 
 

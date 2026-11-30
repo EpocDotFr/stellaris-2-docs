@@ -4,7 +4,7 @@ Every machine in Stellaris runs on the same thing : energy, counted in FE. This 
 
 Every number in this wiki assumes the default energy multiplier (x15). A server can raise or lower it in the Stellaris config, which scales every generator, machine, buffer and cable alike.
 
-[image=stellaris:textures/wiki/rendered_blocks/power_bank width=96 height=96]
+![](../images/rendered_blocks/power_bank.png){ width="96" height="96" }
 
 
 

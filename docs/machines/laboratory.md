@@ -2,7 +2,7 @@
 
 The Laboratory is where you study the parasite infection and develop a cure.
 
-[image=stellaris:textures/wiki/rendered_blocks/laboratory width=96 height=96]
+![](../images/rendered_blocks/laboratory.png){ width="96" height="96" }
 
 It has two tabs : a Research tab and a Vaccine tab. 
 

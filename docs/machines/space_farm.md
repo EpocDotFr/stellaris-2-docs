@@ -2,7 +2,7 @@
 
 Space Farms are blocks that let you grow crops where nothing should grow. Normal farmland is useless off Earth : without oxygen a crop will not grow and cannot even be planted.
 
-[image=stellaris:textures/wiki/rendered_blocks/space_farm width=96 height=96]
+![](../images/rendered_blocks/space_farm.png){ width="96" height="96" }
 
 ## How to use :
 

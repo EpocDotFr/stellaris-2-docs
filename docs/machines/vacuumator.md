@@ -2,7 +2,7 @@
 
 The Vacuumator is the machine that seals food into [Cans](../items/cans.md), the only meal you can eat outside a breathable room.
 
-[image=stellaris:textures/wiki/rendered_blocks/vacuumator width=96 height=96]
+![](../images/rendered_blocks/vacuumator.png){ width="96" height="96" }
 
 
 

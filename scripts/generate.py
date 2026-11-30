@@ -1,3 +1,4 @@
+from shutil import copytree
 from pathlib import Path
 import logging
 import re
@@ -8,6 +9,38 @@ logging.basicConfig(level=logging.INFO)
 heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+)\*{2} *$', re.MULTILINE)
 first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
 refs_regex = re.compile(r'\[ref=stellaris:(?P<target>[^]]+)](?P<text>.+?)\[ref]')
+images_regex = re.compile(r'\[image=stellaris:textures/wiki/(?P<target>[^ \]]+)(?P<params>[^]]*)]')
+
+
+def replace_image(match: re.Match) -> str:
+    groups = match.groupdict()
+
+    target = groups.get('target')
+
+    ret = f'![](../images/{target}.png)'
+
+    raw_params = groups.get('params', '').strip()
+
+    params_items = [
+        raw_param.split('=', 1) for raw_param in raw_params.split(' ')
+    ]
+
+    params = {
+        param[0].strip(): param[1].strip() if len(param) > 1 else None for param in params_items
+    }
+
+    attributes = []
+
+    for key, value in params.items():
+        if key in ('width', 'height'):
+            attributes.append(f'{key}="{value}"')
+        elif key in ('left', 'center', 'right'):
+            attributes.append(f'align={key}')
+
+    if attributes:
+        ret += '{ ' + ' '.join(attributes) + ' }'
+
+    return ret
 
 
 def run() -> None:
@@ -15,7 +48,11 @@ def run() -> None:
     stellaris_dir = root_dir / 'stellaris'
     docs_dir = root_dir / 'docs'
 
-    infos_dir = stellaris_dir / 'common/src/main/resources/data/stellaris/wiki/infos'
+    resources_dir = stellaris_dir / 'common/src/main/resources'
+    wiki_assets_dir = resources_dir / 'assets/stellaris/textures/wiki'
+    infos_dir = resources_dir / 'data/stellaris/wiki/infos'
+
+    copytree(wiki_assets_dir, docs_dir / 'images', dirs_exist_ok=True)
 
     for filename in infos_dir.glob('**/**.md'):
         logging.info(filename)
@@ -44,6 +81,7 @@ def run() -> None:
         content = heading_2_regex.sub(r'## \g<text>', raw_content)
         content = first_list_item_regex.sub(r'\g<prev_line>\n\n\g<first_item>', content)
         content = refs_regex.sub(r'[\g<text>](../\g<target>.md)', content)
+        content = images_regex.sub(replace_image, content)
 
         with open(dest_filename, 'w') as f:
             f.write(f'# {title}\n\n{content}')

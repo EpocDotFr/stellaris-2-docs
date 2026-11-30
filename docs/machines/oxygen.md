@@ -2,7 +2,7 @@
 
 The Oxygen System is the most important system in the universe. Off Earth, an area without oxygen deals 0.5 damage every second to anything that breathes.
 
-[image=stellaris:textures/wiki/rendered_blocks/oxygen_distributor width=96 height=96]
+![](../images/rendered_blocks/oxygen_distributor.png){ width="96" height="96" }
 
 ## Oxygen Distributor
 
@@ -25,7 +25,7 @@ Oxygen is only spent on breathing : 1 mB per living creature standing in the roo
 - Tank Capacity : 10 000 mB 
 - Internal Buffer : 192 000 FE
 
-[image=stellaris:textures/wiki/rendered_blocks/oxygen_propagator width=96 height=96]
+![](../images/rendered_blocks/oxygen_propagator.png){ width="96" height="96" }
 
 ## Oxygen Propagator
 

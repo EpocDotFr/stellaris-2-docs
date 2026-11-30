@@ -9,14 +9,41 @@ accessible in-game.
 
   - Python >= 3.14
   - [Pipenv](https://pipenv.pypa.io/en/latest/)
+  - Minecraft and the [IconExporter](https://www.curseforge.com/minecraft/mc-mods/iconexporter) mod
 
 ## Installation
 
   1. Clone this repo, including submodules (`--recurse-submodules`)
   2. `pipenv install`
-  3. `pipenv run generate`
-  4. `pipenv run zensical serve`
+
+## Usage
+
+### Generating the docs
+
+Extract and transform the documentation from the mod's files.
+
+```shell
+pipenv run generate
+```
+
+### Building the docs
+
+Actually build the documentation from the generated files:
+
+```shell
+pipenv run zensical build
+```
+
+Alternatively, serving the docs locally with autoreload on change:
+
+```shell
+pipenv run zensical serve
+```
+
+### Exporting items
+
+> TODO
 
 ## Credits
 
-  - Stellaris 2 (including documentation contents and illustrations) by [st0x0ef](https://github.com/st0x0ef) and [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License)
+  - Stellaris 2 (including documentation contents) by [st0x0ef](https://github.com/st0x0ef) and [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License)

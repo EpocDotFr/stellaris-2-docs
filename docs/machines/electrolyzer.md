@@ -2,7 +2,7 @@
 
 The Electrolyzer splits water into oxygen and hydrogen. It is the machine that keeps a base breathable, and it also makes the hydrogen used by the hydrogen motors.
 
-[image=stellaris:textures/wiki/rendered_blocks/electrolyzer width=96 height=96]
+![](../images/rendered_blocks/electrolyzer.png){ width="96" height="96" }
 
 
 
@@ -12,7 +12,7 @@ The machine then works on its own. Hydrogen comes out of the face on the machine
 
 Send the oxygen to an [Oxygen Distributor](../machines/oxygen.md) to fill a sealed room with breathable air. 
 
-[image=stellaris:textures/wiki/gui/electrolyzer_gui width=96 height=119]
+![](../images/gui/electrolyzer_gui.png){ width="96" height="119" }
 
 
 

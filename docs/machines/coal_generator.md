@@ -2,7 +2,7 @@
 
 The Coal Generator is a basic power generator that burns coal. It provides a steady supply of energy for your machines and devices, making it an essential first step for any off-earth colony.
 
-[image=stellaris:textures/wiki/rendered_blocks/coal_generator width=96 height=96]
+![](../images/rendered_blocks/coal_generator.png){ width="96" height="96" }
 
 
 

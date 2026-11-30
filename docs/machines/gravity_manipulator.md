@@ -2,7 +2,7 @@
 
 The Gravity Manipulator changes the gravity of the chunk it stands in. It is what makes a space station or a low gravity world feel like home.
 
-[image=stellaris:textures/wiki/rendered_blocks/gravity_manipulator width=96 height=96]
+![](../images/rendered_blocks/gravity_manipulator.png){ width="96" height="96" }
 
 
 
@@ -13,7 +13,7 @@ It only works while it has energy. Cut the power and the chunk goes back to the 
 
 If several manipulators sit in the same chunk, their corrections are averaged. 
 
-[image=stellaris:textures/wiki/gui/gravity_manipulator_gui width=145 height=96]
+![](../images/gui/gravity_manipulator_gui.png){ width="145" height="96" }
 
 
 
