@@ -1,6 +1,6 @@
 # Blue Fish
 
-The Blue Fish is a peaceful schooling creature. It swims in water and in [ref=stellaris:items/blue_liquid]Blue Liquid[ref].
+The Blue Fish is a peaceful schooling creature. It swims in water and in [Blue Liquid](../items/blue_liquid.md).
 
 [entity=stellaris:blue_fish scale=55 icon_scale=12 offset=0.32 height=100 width=150 rotation=(0,-60,0)]
 

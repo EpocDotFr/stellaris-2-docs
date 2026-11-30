@@ -1,24 +1,24 @@
 # Rocket Modules
 
-A bare [ref=stellaris:rocket/rocket]Rocket[ref] flies, but it does not do much else. Modules are what turn it into a real ship.
+A bare [Rocket](../rocket/rocket.md) flies, but it does not do much else. Modules are what turn it into a real ship.
 
 [item=stellaris:cargo_module]
 
-Install them in the Upgrade tab of the [ref=stellaris:machines/engineering_station]Engineering Station[ref] : rocket on the left, module in the middle, upgraded rocket on the right. The modules stay on the rocket item, so they survive landings and rebuilds. 
+Install them in the Upgrade tab of the [Engineering Station](../machines/engineering_station.md) : rocket on the left, module in the middle, upgraded rocket on the right. The modules stay on the rocket item, so they survive landings and rebuilds. 
 
 
 
 ## Cargo Module
 
-Raises the rocket's hold from 1 row to 3 rows. Everything in the hold comes back down with you inside the [ref=stellaris:rocket/lander]Lander[ref]. 
-It also fits the [ref=stellaris:items/rover]Rover[ref], where it adds the same 2 rows. 
+Raises the rocket's hold from 1 row to 3 rows. Everything in the hold comes back down with you inside the [Lander](../rocket/lander.md). 
+It also fits the [Rover](../items/rover.md), where it adds the same 2 rows. 
 
 
 
 ## Hydrogen Motor
 
 Switches the engine from Fuel over to Hydrogen. Empty the tank before installing it, a tank only holds one kind of fuel at a time. 
-It also fits the [ref=stellaris:items/rover]Rover[ref], switching it from Diesel to Hydrogen. 
+It also fits the [Rover](../items/rover.md), switching it from Diesel to Hydrogen. 
 
 [item=stellaris:hydrogen_motor]
 

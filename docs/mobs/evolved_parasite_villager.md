@@ -1,6 +1,6 @@
 # Evolved Parasite Villager
 
-This is an Evolved Parasite Villager. It is the evolved form of the [ref=stellaris:mobs/parasite_villager]Parasite Villager[ref].
+This is an Evolved Parasite Villager. It is the evolved form of the [Parasite Villager](../mobs/parasite_villager.md).
 
 [entity=stellaris:parasite_affected_villager_evolved scale=25 width=150 height=100]
 
@@ -22,7 +22,7 @@ It has three attack variants, and all of them apply Weakness and the infection :
 - Tentacle : adds Slowness for 3 seconds. 
 - Spit : splashes everyone within about 2 blocks of the target. 
 
-Only a [ref=stellaris:items/vaccine]Vaccine[ref] makes you immune to all of it. 
+Only a [Vaccine](../items/vaccine.md) makes you immune to all of it. 
 
 
 

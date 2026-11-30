@@ -7,7 +7,7 @@ The Coal Generator is a basic power generator that burns coal. It provides a ste
 
 
 ## How to use:
-Place the coal generator and connect it to your power grid with [ref=stellaris:machines/cables]Cables[ref]. Add fuel to the fuel slot to start generating power. 
+Place the coal generator and connect it to your power grid with [Cables](../machines/cables.md). Add fuel to the fuel slot to start generating power. 
 It also pushes energy directly into machines placed right next to it. 
 
 

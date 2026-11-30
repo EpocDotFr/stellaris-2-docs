@@ -7,9 +7,9 @@ The Solar Panel is a basic power generator that runs on sunlight. It never needs
 
 
 ## How to use :
-Place the solar panel where the block directly above it can see the sky, and connect it to your power grid. It produces energy during the day and stops at night. Pair it with a [ref=stellaris:machines/star_light_panel]Star Light Panel[ref] to cover the night. 
+Place the solar panel where the block directly above it can see the sky, and connect it to your power grid. It produces energy during the day and stops at night. Pair it with a [Star Light Panel](../machines/star_light_panel.md) to cover the night. 
 
-It also has an item slot : put a chargeable item in it, such as an [ref=stellaris:items/oil_finder]Oil Finder[ref] or a [ref=stellaris:items/space_suit]Space Suit[ref] helmet, and the panel will refill it. 
+It also has an item slot : put a chargeable item in it, such as an [Space Suit](../items/oil_finder]Oil Finder[ref] or a [ref=stellaris:items/space_suit.md) helmet, and the panel will refill it. 
 
 
 

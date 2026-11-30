@@ -6,7 +6,7 @@ The Oxygen System is the most important system in the universe. Off Earth, an ar
 
 ## Oxygen Distributor
 
-The oxygen distributor fills a sealed room with breathable air. Give it power and oxygen, either through a [ref=stellaris:machines/pipes]Pipe[ref] coming from an [ref=stellaris:machines/electrolyzer]Electrolyzer[ref] or directly with a [ref=stellaris:items/fluid_cell]Fluid Cell[ref] in its input slot. 
+The oxygen distributor fills a sealed room with breathable air. Give it power and oxygen, either through a [Fluid Cell](../machines/pipes]Pipe[ref] coming from an [ref=stellaris:machines/electrolyzer]Electrolyzer[ref] or directly with a [ref=stellaris:items/fluid_cell.md) in its input slot. 
 
 The room is filled by air spreading from the distributor through every block you could walk through, and it must respect three rules : 
 
@@ -14,7 +14,7 @@ The room is filled by air spreading from the distributor through every block you
 - The room must fit inside **3 x 3 chunks**, over the full height of the world. That area is measured around the room itself, not around the machine, so the distributor can sit anywhere inside it — a corner is fine. A room that does not fit loses its oxygen entirely. 
 - A room can hold at most 50 000 blocks of air. 
 
-Oxygen is only spent on breathing : 1 mB per living creature standing in the room, each update. An empty room costs nothing but the energy. A player wearing a full [ref=stellaris:items/space_suit]Space Suit[ref] with oxygen in the helmet breathes from the suit instead and costs the distributor nothing. 
+Oxygen is only spent on breathing : 1 mB per living creature standing in the room, each update. An empty room costs nothing but the energy. A player wearing a full [Space Suit](../items/space_suit.md) with oxygen in the helmet breathes from the suit instead and costs the distributor nothing. 
 
 
 
@@ -35,6 +35,6 @@ While powered, it adds its own 3 x 3 chunks to the area a distributor is allowed
 
 
 
-*Fun fact*: fire cannot burn without oxygen. A torch is fine, but flames go out instantly outside an oxygenated room, and normal crops refuse to grow or even to be planted. Use a [ref=stellaris:machines/space_farm]Space Farm[ref] to farm without air.
+*Fun fact*: fire cannot burn without oxygen. A torch is fine, but flames go out instantly outside an oxygenated room, and normal crops refuse to grow or even to be planted. Use a [Space Farm](../machines/space_farm.md) to farm without air.
 
 [item=stellaris:oxygen_distributor onlyIcon]

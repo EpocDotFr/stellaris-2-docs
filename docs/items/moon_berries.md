@@ -8,4 +8,4 @@ They make a handy snack for explorers far from home, restoring a little hunger t
 
 You can make them fall by shooting an arrow on the vine!
 
-Remember that food can only be eaten where there is air to breathe. Out in the vacuum you will have to seal them into a [ref=stellaris:items/cans]Can[ref] first.
+Remember that food can only be eaten where there is air to breathe. Out in the vacuum you will have to seal them into a [Can](../items/cans.md) first.

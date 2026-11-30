@@ -17,7 +17,7 @@ The Tablet is the companion The Stellar Company hands to every astronaut. You ar
 
 
 - **Wiki** : these pages. Every machine, item, mob and rocket part of the mod. 
-- **SD Card reader** : reads the [ref=stellaris:items/sd_card]SD Cards[ref] you find in the structures of the Moon and of Earth. 
+- **SD Card reader** : reads the [SD Cards](../items/sd_card.md) you find in the structures of the Moon and of Earth. 
 - **Planets** : the list of the worlds you can reach, with their gravity, their atmosphere and their temperatures. 
 - **Stats** : what you have built, launched and explored so far.
 

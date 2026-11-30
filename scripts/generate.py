@@ -7,6 +7,7 @@ logging.basicConfig(level=logging.INFO)
 
 heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+)\*{2} *$', re.MULTILINE)
 first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
+refs_regex = re.compile(r'\[ref=stellaris:(?P<target>.+)](?P<text>.+)\[ref]')
 
 
 def run() -> None:
@@ -42,6 +43,7 @@ def run() -> None:
 
         content = heading_2_regex.sub(r'## \g<text>', raw_content)
         content = first_list_item_regex.sub(r'\g<prev_line>\n\n\g<first_item>', content)
+        content = refs_regex.sub(r'[\g<text>](../\g<target>.md)', content)
 
         with open(dest_filename, 'w') as f:
             f.write(f'# {title}\n\n{content}')

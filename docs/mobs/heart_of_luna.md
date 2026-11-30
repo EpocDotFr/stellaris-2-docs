@@ -1,6 +1,6 @@
 # Heart of Luna
 
-The deep lab was meant to be a refuge. When the surface fell, the survivors dug down and sealed the tunnels behind them - and never understood that the [ref=stellaris:mobs/infection]Infection[ref] had come down with them, in someone's blood.
+The deep lab was meant to be a refuge. When the surface fell, the survivors dug down and sealed the tunnels behind them - and never understood that the [Infection](../mobs/infection.md) had come down with them, in someone's blood.
 
 [entity=stellaris:heart_of_luna scale=18 width=150 height=100]
 

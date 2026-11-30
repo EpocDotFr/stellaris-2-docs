@@ -1,13 +1,13 @@
 # Fuel Refinery
 
-The Fuel Refinery is the machine that turns [ref=stellaris:items/oil]Oil[ref] into the two fuels of the mod.
+The Fuel Refinery is the machine that turns [Oil](../items/oil.md) into the two fuels of the mod.
 
 [image=stellaris:textures/wiki/rendered_blocks/fuel_refinery width=96 height=96]
 
 
 
 ## How to use :
-Place the fuel refinery, power it, then feed oil into its input tank with a [ref=stellaris:machines/pipes]Pipe[ref], a bucket or a [ref=stellaris:items/fluid_cell]Fluid Cell[ref]. 
+Place the fuel refinery, power it, then feed oil into its input tank with a [Fluid Cell](../machines/pipes]Pipe[ref], a bucket or a [ref=stellaris:items/fluid_cell.md). 
 It refines oil into Fuel and Diesel at the same time, and both come out on their own side : Fuel leaves through the face on the machine's right, Diesel through the face on its left. You can also pull them out with a container in the matching slots. 
 
 
