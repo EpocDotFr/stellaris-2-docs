@@ -8,7 +8,7 @@ Cans are the only way to eat in space. On a planet without a breathable atmosphe
 
 
 
-**How to eat a can** 
+## How to eat a can
 
 Hold the can and right-click it. You need something to drink to get the food down : 
 - A [ref=stellaris:items/fluid_cell]Fluid Cell[ref] filled with **water**, anywhere in your inventory. Each can uses 100 mB, so a full cell lasts 30 meals. 
@@ -16,7 +16,7 @@ Hold the can and right-click it. You need something to drink to get the food dow
 
 
 
-**Sizes and colors** 
+## Sizes and colors
 
 Cans come in the sixteen dye colors, and any of them can be recolored later. 
 - A small can holds 10 nutrition. 

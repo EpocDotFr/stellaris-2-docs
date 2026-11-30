@@ -8,7 +8,7 @@ Every number in this wiki assumes the default energy multiplier (x15). A server 
 
 
 
-**Everything has a buffer** 
+## Everything has a buffer
 
 A machine is not wired to a generator the way a lamp is wired to a socket. Every machine, every generator and every [ref=stellaris:machines/power_bank]Power Bank[ref] holds its own private pool of energy, and all a [ref=stellaris:machines/cables]Cable[ref] does is move energy from a fuller buffer to an emptier one.
 
@@ -16,7 +16,7 @@ That has one consequence worth remembering : a machine keeps running for a while
 
 
 
-**Making it** 
+## Making it
 
 Four generators, in rough order of how much trouble they are : 
 - [ref=stellaris:machines/solar_panel]Solar Panel[ref] : 15 FE/t, and only while the sun is on it. 
@@ -28,13 +28,13 @@ A single diesel generator at 75 FE/t is enough to run one Electrolyzer or Fuel R
 
 
 
-**Moving it** 
+## Moving it
 
 Cables carry 300 FE/t and nothing else — they will not move fluids, which is what [ref=stellaris:machines/pipes]Pipes[ref] are for. One cable run can therefore feed four diesel generators' worth of output before the cable itself becomes the limit.
 
 
 
-**Storing it** 
+## Storing it
 
 A Power Bank is a buffer with nothing attached : it takes in surplus and gives it back when the generators cannot keep up. Tier 1 holds 240 000 FE.
 

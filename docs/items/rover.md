@@ -13,7 +13,7 @@ To pick it back up, hit the empty rover while sneaking. It keeps its fuel and mo
 
 
 
-**Modules** 
+## Modules
 
 Install modules at the [ref=stellaris:machines/engineering_station]Engineering Station[ref], in the Upgrade Station tab. The rover shares two of the [ref=stellaris:rocket/rocket_modules]Rocket Modules[ref] and has two of its own, all found in the chests of Moon Spheres. 
 - **Cargo Module** : adds 2 more rows of inventory. 

@@ -11,7 +11,7 @@ Kill one and there is a 35% chance a [ref=stellaris:mobs/parasite]Lunar Parasite
 
 
 
-**Evolution** 
+## Evolution
 
 Beware! After about two minutes of life, a wounded Parasite Villager (below 70% health) can evolve at any moment into an [ref=stellaris:mobs/evolved_parasite_villager]Evolved Parasite Villager[ref]. 
 Finishing them off quickly is safer than leaving them injured. 

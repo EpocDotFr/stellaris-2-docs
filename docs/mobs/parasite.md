@@ -11,7 +11,7 @@ Parasites spawn all over the Moon, but they are far more common underground than
 
 
 
-**Drops** 
+## Drops
 
 - A Parasite, only when you kill it yourself. Store those in a Pathogen Storage Cell to research the [ref=stellaris:items/vaccine]Vaccine[ref]. 
 - A Lunar Parasite Tooth, 20% of the time. 

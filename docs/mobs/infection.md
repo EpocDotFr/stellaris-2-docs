@@ -14,7 +14,7 @@ The [ref=stellaris:mobs/alien]Aliens[ref] at the sphere already knew what it was
 
 
 
-**Carrying it** 
+## Carrying it
 
 A [ref=stellaris:mobs/parasite]Lunar Parasite[ref] latches on and puts it into you. So do the [ref=stellaris:mobs/parasite_villager]Parasite Villagers[ref], which is what is left of the colonists. So does the cloud the [ref=stellaris:mobs/heart_of_luna]thing in the deep lab[ref] leaves behind when it roars.
 
@@ -24,7 +24,7 @@ Nothing native to the Moon can catch it. The parasites, the [ref=stellaris:mobs/
 
 
 
-**Ending it** 
+## Ending it
 
 Milk will not touch it. There is exactly one way out, and the Stellar Company had to invent it : study the parasite in a [ref=stellaris:machines/laboratory]Laboratory[ref] until you understand it well enough to build a [ref=stellaris:items/vaccine]Vaccine[ref] from its own structure.
 

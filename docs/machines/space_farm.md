@@ -4,7 +4,7 @@ Space Farms are blocks that let you grow crops where nothing should grow. Normal
 
 [image=stellaris:textures/wiki/rendered_blocks/space_farm width=96 height=96]
 
-**How to use :**
+## How to use :
 
 - Place a space farm and right-click it with dirt or grass in hand. It becomes a dirt farm.
 

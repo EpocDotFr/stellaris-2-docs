@@ -8,7 +8,7 @@ The [ref=stellaris:mobs/parasite]Lunar Parasite[ref] latches onto you and inflic
 
 
 
-**Step 1 - Collect** 
+## Step 1 - Collect
 
 Kill Lunar Parasites yourself to get Parasites, and store them in a Pathogen Storage Cell (right-click with the cell in hand). 
 
@@ -16,13 +16,13 @@ Kill Lunar Parasites yourself to get Parasites, and store them in a Pathogen Sto
 
 
 
-**Step 2 - Research** 
+## Step 2 - Research
 
 Feed the filled cell to the [ref=stellaris:machines/laboratory]Laboratory[ref] and run the research stages. The fourth one names the last ingredient, so the vaccine can be crafted from stage 4 onwards. 
 
 
 
-**Step 3 - Craft** 
+## Step 3 - Craft
 
 In the Laboratory's Vaccine tab, combine : 
 - A Honey Bottle 
@@ -32,7 +32,7 @@ In the Laboratory's Vaccine tab, combine :
 
 
 
-**Step 4 - Use** 
+## Step 4 - Use
 
 Right-click with the Vaccine in hand. It clears the infection you already have and makes you **permanently immune**, so parasites can never infect you again. 
 Using it before the research is finished only tells you that you are not ready.

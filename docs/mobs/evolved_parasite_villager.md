@@ -8,13 +8,13 @@ Unlike its earlier form, this one hunts. It actively chases players, villagers a
 
 
 
-**Infection aura** 
+## Infection aura
 
 Every 1.5 seconds it infects every living creature within 4 blocks, whether it has hit them or not. Staying next to it is enough to get sick. 
 
 
 
-**Attacks** 
+## Attacks
 
 It has three attack variants, and all of them apply Weakness and the infection : 
 - Claw : a straight melee hit. 

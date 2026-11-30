@@ -4,7 +4,7 @@ The Oxygen System is the most important system in the universe. Off Earth, an ar
 
 [image=stellaris:textures/wiki/rendered_blocks/oxygen_distributor width=96 height=96]
 
-**Oxygen Distributor**
+## Oxygen Distributor
 
 The oxygen distributor fills a sealed room with breathable air. Give it power and oxygen, either through a [ref=stellaris:machines/pipes]Pipe[ref] coming from an [ref=stellaris:machines/electrolyzer]Electrolyzer[ref] or directly with a [ref=stellaris:items/fluid_cell]Fluid Cell[ref] in its input slot. 
 
@@ -17,7 +17,7 @@ Oxygen is only spent on breathing : 1 mB per living creature standing in the roo
 
 
 
-**Stats :** 
+## Stats :
 - Energy Consumption : 15 FE per update, by default one update per second 
 - Oxygen Consumption : 1 mB per breathing creature per update 
 - Tank Capacity : 10 000 mB 
@@ -25,7 +25,7 @@ Oxygen is only spent on breathing : 1 mB per living creature standing in the roo
 
 [image=stellaris:textures/wiki/rendered_blocks/oxygen_propagator width=96 height=96]
 
-**Oxygen Propagator**
+## Oxygen Propagator
 
 The oxygen propagator extends the reach of a distributor. It needs energy, but no oxygen of its own. 
 

@@ -12,7 +12,7 @@ The [ref=stellaris:mobs/alien]Aliens[ref] who trade at the sphere's edge were no
 
 
 
-**What we know** 
+## What we know
 
 Come within 48 blocks and it knows. It turns, and it roars, and it will not be hurried.
 
@@ -24,7 +24,7 @@ There is no safe range. There are only trades.
 
 
 
-**Stats :** 
+## Stats :
 - Health : 400.0 
 - Speed : 0.25 
 - Armor : 8.0 

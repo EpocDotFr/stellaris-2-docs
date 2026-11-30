@@ -11,7 +11,7 @@ Each world pulls with its own strength, given in m/s² :
 
 
 
-**What changes** 
+## What changes
 
 Gravity is not only a jump height. Three things move together when it drops : 
 - You accelerate downwards more slowly, so you jump higher and hang in the air longer. 
@@ -24,7 +24,7 @@ It is not just you, either. Arrows, thrown potions, falling blocks, dropped item
 
 
 
-**Changing it** 
+## Changing it
 
 A [ref=stellaris:machines/gravity_manipulator]Gravity Manipulator[ref] overrides gravity for the chunk it stands in, anywhere from 0 to 20, for as long as it has power. That is how a space station is made to feel like home, and how you keep your footing somewhere that has none.
 

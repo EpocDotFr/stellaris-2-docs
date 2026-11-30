@@ -1,8 +1,11 @@
 from pathlib import Path
 import logging
+import re
 
 
 logging.basicConfig(level=logging.INFO)
+
+heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+)\*{2} *$', re.MULTILINE)
 
 
 def run() -> None:
@@ -36,8 +39,10 @@ def run() -> None:
 
         title = metadata.get('title')
 
+        content = heading_2_regex.sub(r'## \g<text>', raw_content)
+
         with open(dest_filename, 'w') as f:
-            f.write(f'# {title}\n\n{raw_content}')
+            f.write(f'# {title}\n\n{content}')
 
 
 if __name__ == '__main__':

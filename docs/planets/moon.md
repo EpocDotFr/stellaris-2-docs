@@ -27,6 +27,6 @@ But, if humanity went to the Moon, it is because of its resources.
 
 The Moon may look like just a simple and big rock, but if you dig deep, you may find some surprises...
 
-**Attention!**
+## Attention!
 The Moon atmosphere is not breathable for players! To be able to breathe, you need to wear a full [ref=stellaris:items/space_suit]Space Suit[ref] with an oxygen module.
 The air is not the only thing that will kill you : most of what lives here carries the [ref=stellaris:mobs/infection]Infection[ref].

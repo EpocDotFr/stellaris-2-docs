@@ -11,7 +11,7 @@ You will find schools of 3 to 7 of them in the lunar lakes. They never spawn on 
 
 
 
-**Drops** 
+## Drops
 
 - Blue Plasma 
 

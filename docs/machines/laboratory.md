@@ -8,7 +8,7 @@ It has two tabs : a Research tab and a Vaccine tab.
 
 
 
-**Research** 
+## Research
 
 Kill [ref=stellaris:mobs/parasite]Lunar Parasites[ref] yourself to collect Parasites, then right-click with a Pathogen Storage Cell in hand to load every Parasite in your inventory into the cell. One cell holds up to 500. 
 
@@ -26,7 +26,7 @@ Research has six stages. Each successful stage gives you an SD card with a piece
 
 
 
-**Vaccine** 
+## Vaccine
 
 Stage 4 names the last ingredient, so from there you can switch to the Vaccine tab and combine the four ingredients to craft a [ref=stellaris:items/vaccine]Vaccine[ref], which makes you permanently immune to the infection. 
 Stage 5 only files the complete procedure : it adds nothing to the formula, and its SD card simply recaps the finished recipe. 

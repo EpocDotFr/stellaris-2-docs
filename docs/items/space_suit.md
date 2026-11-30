@@ -31,7 +31,7 @@ __**Modules**__
 
 Install modules at the [ref=stellaris:machines/engineering_station]Engineering Station[ref], in the Upgrade tab. Each module only fits one piece of the suit. 
 
-**Helmet**
+## Helmet
 
 
 - [ref=stellaris:items/oxygen_module]Oxygen Module[ref]
@@ -40,13 +40,13 @@ Install modules at the [ref=stellaris:machines/engineering_station]Engineering S
 
 Charge the helmet by placing it in the output slot of a [ref=stellaris:machines/power_bank]Power Bank[ref]. 
 
-**Chestplate** 
+## Chestplate
 - Diesel tank module, three tiers : 1 000, 2 000 or 3 000 mB. 
 - Hydrogen tank module, three tiers : 1 000, 2 000 or 3 000 mB. 
 These carry the fuel your boots burn. 
 
-**Boots** 
+## Boots
 - Jet module, three tiers : lets you fly. Tier 1 burns 8 mB of fuel per second and climbs at 0.35 blocks per tick, tier 2 burns 5 and climbs at 0.5, tier 3 burns 3 and climbs at 0.7. Higher tiers both last longer and fly better. 
 
-**Any piece** 
+## Any piece
 - Damage Protection module, three tiers : gives that piece the armor of iron, diamond or netherite. Each module covers a single piece, so a full set takes four.

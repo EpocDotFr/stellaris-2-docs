@@ -4,13 +4,13 @@ The rocket is the whole point of Stellaris. It is what turns a base into a space
 
 [item=stellaris:rocket]
 
-**Building one** 
+## Building one
 
 Assemble it in the Rocket Station tab of the [ref=stellaris:machines/engineering_station]Engineering Station[ref] : a Rocket Nose Cone on top, [ref=stellaris:items/titanium]Titanium[ref] ingots for the hull, four Rocket Fins and a Rocket Engine at the bottom. 
 
 
 
-**Launching** 
+## Launching
 
 Put down a [ref=stellaris:rocket/rocket_launch_pad]Rocket Launch Pad[ref] and right-click its center with the rocket to place it. Climb in, then feed it [ref=stellaris:items/diesel]Fuel[ref] through the fuel slot : a bucket or a [ref=stellaris:items/fluid_cell]Fluid Cell[ref] adds 1 000 mB at a time, up to a tank of 3 000 mB. 
 
@@ -22,7 +22,7 @@ Landing is done by a [ref=stellaris:rocket/lander]Lander[ref], which brings you 
 
 
 
-**Modules** 
+## Modules
 
 The rocket accepts modules, installed in the Upgrade tab of the Engineering Station. See [ref=stellaris:rocket/rocket_modules]Rocket Modules[ref]. 
 

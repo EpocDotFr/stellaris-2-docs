@@ -8,14 +8,14 @@ Install them in the Upgrade tab of the [ref=stellaris:machines/engineering_stati
 
 
 
-**Cargo Module** 
+## Cargo Module
 
 Raises the rocket's hold from 1 row to 3 rows. Everything in the hold comes back down with you inside the [ref=stellaris:rocket/lander]Lander[ref]. 
 It also fits the [ref=stellaris:items/rover]Rover[ref], where it adds the same 2 rows. 
 
 
 
-**Hydrogen Motor** 
+## Hydrogen Motor
 
 Switches the engine from Fuel over to Hydrogen. Empty the tank before installing it, a tank only holds one kind of fuel at a time. 
 It also fits the [ref=stellaris:items/rover]Rover[ref], switching it from Diesel to Hydrogen. 
@@ -24,7 +24,7 @@ It also fits the [ref=stellaris:items/rover]Rover[ref], switching it from Diesel
 
 
 
-**Autopilot Module** 
+## Autopilot Module
 
 Right-click the module in hand to choose a destination, then install it. With an autopilot on board the rocket flies straight to that world by itself instead of opening the destination screen, and the lander comes down gently instead of exploding on impact. 
 
@@ -32,7 +32,7 @@ Right-click the module in hand to choose a destination, then install it. With an
 
 
 
-**Shield Module** 
+## Shield Module
 
 Adds heat shields to the hull. 
 
@@ -40,12 +40,12 @@ Adds heat shields to the hull.
 
 
 
-**Skins** 
+## Skins
 
 Purely cosmetic repaints of the hull : Galaxy, Frost and Military. 
 
 
 
-**Rocket Models** 
+## Rocket Models
 
 Change the shape and size of the ship itself : Tiny, Small and Big rocket models.

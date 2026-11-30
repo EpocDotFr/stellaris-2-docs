@@ -17,9 +17,9 @@ __TATHAN, Philosopher and Astronaut, 2026__
 
 
 
-**How to store oxygen**
+## How to store oxygen
 The module stores oxygen in your **helmet**, and you can refill it at an [ref=stellaris:machines/oxygen]Oxygen Distributor[ref] or from a [ref=stellaris:items/fluid_cell]Fluid Cell[ref] of oxygen held in hand.
 
 
-**Tiers**
+## Tiers
 The module has three tiers that allows to you to carry more oxygen in your helmet : 1 200, 3 600 or 6 000 mB.

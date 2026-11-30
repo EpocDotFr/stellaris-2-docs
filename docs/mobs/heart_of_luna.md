@@ -12,7 +12,7 @@ Doctor Vey carried the last of her vaccine down to the core herself. If the infe
 
 
 
-**What we know** 
+## What we know
 
 It does not breathe, and it cannot catch the thing it spreads. Its presence is felt from 48 blocks away, long before you see it.
 
@@ -26,13 +26,13 @@ Its ray is the thing that kills. A shield turned into the beam takes barely a qu
 
 
 
-**Drops** 
+## Drops
 - 4 to 8 Lunar Parasite Teeth 
 - 8 to 16 Amethyst Shards
 
 
 
-**Stats :** 
+## Stats :
 - Health : 550.0 
 - Damage : 14.0, doubled while enraged 
 - Speed : 0.23 
