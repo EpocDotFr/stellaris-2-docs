@@ -9,7 +9,7 @@ Diesel is refined from [Oil](../items/oil.md) in the [Fuel Refinery](../machines
 
 
 
-## Stats :
+## Stats
 
 - Fuel : Diesel only 
 - Power Output : 75 FE/t 

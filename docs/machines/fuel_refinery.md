@@ -6,13 +6,13 @@ The Fuel Refinery is the machine that turns [Oil](../items/oil.md) into the two 
 
 
 
-## How to use :
+## How to use
 Place the fuel refinery, power it, then feed oil into its input tank with a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid_cell.md). 
 It refines oil into Fuel and Diesel at the same time, and both come out on their own side : Fuel leaves through the face on the machine's right, Diesel through the face on its left. You can also pull them out with a container in the matching slots. 
 
 
 
-## Stats :
+## Stats
 
 - Power Consumption : 75 FE/t while refining 
 - Oil Consumption : 10 mB/t 

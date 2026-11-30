@@ -10,7 +10,7 @@ Pipes carry fluids, never energy. For energy use [Cables](../machines/cables.md)
 
 
 
-## Stats :
+## Stats
 
 - Transfer Rate : 250 mB/t in and out 
 - Internal Capacity : 1 000 mB

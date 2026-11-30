@@ -33,7 +33,7 @@ Its ray is the thing that kills. A shield turned into the beam takes barely a qu
 
 
 
-## Stats :
+## Stats
 
 - Health : 550.0 
 - Damage : 14.0, doubled while enraged 
