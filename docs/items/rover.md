@@ -6,7 +6,7 @@ The Rover is a drivable vehicle built for exploring the surface of other planets
 
 Craft it at a crafting table from iron ingots, a cable, an empty bucket, [Titanium](../items/titanium.md) ingots and redstone dust. 
 
-Place it down, hop in and drive across hostile terrain in comfort, with room for a second passenger. It runs on [Fluid Cell](../items/diesel]Diesel[ref] : drop a diesel bucket or a [ref=stellaris:items/fluid_cell.md) in its fuel slot to refill the tank. 
+Place it down, hop in and drive across hostile terrain in comfort, with room for a second passenger. It runs on [Diesel](../items/diesel.md) : drop a diesel bucket or a [Fluid Cell](../items/fluid_cell.md) in its fuel slot to refill the tank. 
 Its tank is generous, so one bucket takes you a very long way. Drive carefully though, a rover at full speed hurts anything it runs into. 
 
 To pick it back up, hit the empty rover while sneaking. It keeps its fuel and modules, but everything in its inventory drops on the ground. 
@@ -15,7 +15,7 @@ To pick it back up, hit the empty rover while sneaking. It keeps its fuel and mo
 
 ## Modules
 
-Install modules at the [Rocket Modules](../machines/engineering_station]Engineering Station[ref], in the Upgrade Station tab. The rover shares two of the [ref=stellaris:rocket/rocket_modules.md) and has two of its own, all found in the chests of Moon Spheres. 
+Install modules at the [Engineering Station](../machines/engineering_station.md), in the Upgrade Station tab. The rover shares two of the [Rocket Modules](../rocket/rocket_modules.md) and has two of its own, all found in the chests of Moon Spheres. 
 
 - **Cargo Module** : adds 2 more rows of inventory. 
 - **Hydrogen Motor** : switches the engine over to hydrogen instead of diesel. 

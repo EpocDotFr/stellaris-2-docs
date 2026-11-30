@@ -7,7 +7,7 @@ The Fluid Tank is used to store any kind of fluid.
 
 
 ## How to use:
-Place the Fluid Tank. Now you can connect [Fluid Cell](../machines/pipes]Pipes[ref] to it to input and output fluids, or fill and empty it with a bucket or a [ref=stellaris:items/fluid_cell.md). 
+Place the Fluid Tank. Now you can connect [Pipes](../machines/pipes.md) to it to input and output fluids, or fill and empty it with a bucket or a [Fluid Cell](../items/fluid_cell.md). 
 One tank holds one kind of fluid at a time. 
 
 

@@ -19,4 +19,4 @@ A public antenna can be used by everyone. A private antenna can only be used by 
 
 ## Whitelist players
 
-To whitelist players you need a [Friends List](../items/friends_list]Friends List[ref]. Add your friends to your list, then right-click the antenna with the [ref=stellaris:items/friends_list.md) in hand.
+To whitelist players you need a [Friends List](../items/friends_list.md). Add your friends to your list, then right-click the antenna with the [Friends List](../items/friends_list.md) in hand.

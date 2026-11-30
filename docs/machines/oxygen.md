@@ -6,7 +6,7 @@ The Oxygen System is the most important system in the universe. Off Earth, an ar
 
 ## Oxygen Distributor
 
-The oxygen distributor fills a sealed room with breathable air. Give it power and oxygen, either through a [Fluid Cell](../machines/pipes]Pipe[ref] coming from an [ref=stellaris:machines/electrolyzer]Electrolyzer[ref] or directly with a [ref=stellaris:items/fluid_cell.md) in its input slot. 
+The oxygen distributor fills a sealed room with breathable air. Give it power and oxygen, either through a [Pipe](../machines/pipes.md) coming from an [Electrolyzer](../machines/electrolyzer.md) or directly with a [Fluid Cell](../items/fluid_cell.md) in its input slot. 
 
 The room is filled by air spreading from the distributor through every block you could walk through, and it must respect three rules : 
 

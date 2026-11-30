@@ -6,4 +6,4 @@ Silicon is the best semiconductor in the universe.
 
 A [Blender](../machines/blender.md) grinds Nether Quartz and coal into it. 
 
-The Stellar Company uses it in all of its electronic devices : the [Engineering Station](../items/sd_card]SD Card[ref], the [ref=stellaris:items/oil_finder]Oil Finder[ref], the [ref=stellaris:machines/antenna]Antenna[ref] and the [ref=stellaris:machines/engineering_station.md) all need it.
+The Stellar Company uses it in all of its electronic devices : the [SD Card](../items/sd_card.md), the [Oil Finder](../items/oil_finder.md), the [Antenna](../machines/antenna.md) and the [Engineering Station](../machines/engineering_station.md) all need it.

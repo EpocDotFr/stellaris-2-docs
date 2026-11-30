@@ -7,7 +7,7 @@ The Water Pump draws water from the world and feeds it into your fluid network.
 ## How to use :
 Place the pump **directly on top of a water source block**, and power it. Nothing else works : a water block next to the pump or one block lower will be ignored. 
 
-Each cycle it swallows the source block below it and stores 1 000 mB of water, then pushes that water out of its **top** face. Connect a [Fluid Tank](../machines/pipes]Pipe[ref] above it to carry the water to an [ref=stellaris:machines/electrolyzer]Electrolyzer[ref] or a [ref=stellaris:machines/fluid_tank.md). 
+Each cycle it swallows the source block below it and stores 1 000 mB of water, then pushes that water out of its **top** face. Connect a [Pipe](../machines/pipes.md) above it to carry the water to an [Electrolyzer](../machines/electrolyzer.md) or a [Fluid Tank](../machines/fluid_tank.md). 
 
 Because the source block is consumed, build the pump over an infinite water source so the water flows back and the pump never runs dry. 
 

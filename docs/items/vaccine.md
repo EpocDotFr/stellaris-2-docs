@@ -4,7 +4,7 @@ The Vaccine is your cure against the parasite infection that spreads on the Moon
 
 [item=stellaris:vaccine]
 
-The [Parasite Villagers](../mobs/parasite]Lunar Parasite[ref] latches onto you and inflicts the infection, which damages you at random for as long as it lasts. [ref=stellaris:mobs/parasite_villager.md) and their evolved form spread it too. To fight back, you must research a cure. 
+The [Lunar Parasite](../mobs/parasite.md) latches onto you and inflicts the infection, which damages you at random for as long as it lasts. [Parasite Villagers](../mobs/parasite_villager.md) and their evolved form spread it too. To fight back, you must research a cure. 
 
 
 

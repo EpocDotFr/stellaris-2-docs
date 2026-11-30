@@ -6,7 +6,7 @@ The sphere was here long before we were.
 
 It is older than the regolith it rests on - seamless metal that our drills cannot scratch and our scanners cannot read. The colonists took it for a monument. The surveyor who wrote that report came to wonder whether it was a warning, left for us, that we arrived too late to understand.
 
-Something grew up guarding it. The [Moon](../mobs/star_crawler]Star Crawlers[ref] that skitter across the [ref=stellaris:planets/moon.md) are small things; this is what one becomes when nothing stops it. It does not roam. It circles the sphere, and it has been circling a long time.
+Something grew up guarding it. The [Star Crawlers](../mobs/star_crawler.md) that skitter across the [Moon](../planets/moon.md) are small things; this is what one becomes when nothing stops it. It does not roam. It circles the sphere, and it has been circling a long time.
 
 The [Aliens](../mobs/alien.md) who trade at the sphere's edge were not surprised by the parasite when we showed them a sample. They recoiled, and paid us to keep it away from them. They have watched this blight hollow out other worlds. Whatever the sphere is, they knew about it first.
 

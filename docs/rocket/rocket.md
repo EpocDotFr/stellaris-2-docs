@@ -6,13 +6,13 @@ The rocket is the whole point of Stellaris. It is what turns a base into a space
 
 ## Building one
 
-Assemble it in the Rocket Station tab of the [Titanium](../machines/engineering_station]Engineering Station[ref] : a Rocket Nose Cone on top, [ref=stellaris:items/titanium.md) ingots for the hull, four Rocket Fins and a Rocket Engine at the bottom. 
+Assemble it in the Rocket Station tab of the [Engineering Station](../machines/engineering_station.md) : a Rocket Nose Cone on top, [Titanium](../items/titanium.md) ingots for the hull, four Rocket Fins and a Rocket Engine at the bottom. 
 
 
 
 ## Launching
 
-Put down a [Fluid Cell](../rocket/rocket_launch_pad]Rocket Launch Pad[ref] and right-click its center with the rocket to place it. Climb in, then feed it [ref=stellaris:items/diesel]Fuel[ref] through the fuel slot : a bucket or a [ref=stellaris:items/fluid_cell.md) adds 1 000 mB at a time, up to a tank of 3 000 mB. 
+Put down a [Rocket Launch Pad](../rocket/rocket_launch_pad.md) and right-click its center with the rocket to place it. Climb in, then feed it [Fuel](../items/diesel.md) through the fuel slot : a bucket or a [Fluid Cell](../items/fluid_cell.md) adds 1 000 mB at a time, up to a tank of 3 000 mB. 
 
 Start the engine and a countdown of 10 seconds begins before the rocket lifts off. Each launch burns 1 000 mB, so a full tank is worth three trips. 
 Make sure the sky above the pad is clear, the rocket refuses to start if anything blocks its path. 

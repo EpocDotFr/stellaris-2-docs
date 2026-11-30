@@ -16,17 +16,17 @@ The [Aliens](../mobs/alien.md) at the sphere already knew what it was. They have
 
 ## Carrying it
 
-A [thing in the deep lab](../mobs/parasite]Lunar Parasite[ref] latches on and puts it into you. So do the [ref=stellaris:mobs/parasite_villager]Parasite Villagers[ref], which is what is left of the colonists. So does the cloud the [ref=stellaris:mobs/heart_of_luna.md) leaves behind when it roars.
+A [Lunar Parasite](../mobs/parasite.md) latches on and puts it into you. So do the [Parasite Villagers](../mobs/parasite_villager.md), which is what is left of the colonists. So does the cloud the [thing in the deep lab](../mobs/heart_of_luna.md) leaves behind when it roars.
 
 It does not drain you steadily. It takes you **at random** - a point of health every few seconds, on no schedule you can read, for as long as it lasts. That is what makes it dangerous. An infection you caught at full health is an inconvenience. The same infection at three hearts, halfway up a cliff, is not. Treat it as a reason to turn back, never as a timer to sit out.
 
-Nothing native to the Moon can catch it. The parasites, the [Crawlers](../mobs/luna_shadow]Shadows[ref], the [ref=stellaris:mobs/star_crawler.md), the Aliens and both of the things that guard them are all immune. Only what came from Earth can be hollowed out.
+Nothing native to the Moon can catch it. The parasites, the [Shadows](../mobs/luna_shadow.md), the [Crawlers](../mobs/star_crawler.md), the Aliens and both of the things that guard them are all immune. Only what came from Earth can be hollowed out.
 
 
 
 ## Ending it
 
-Milk will not touch it. There is exactly one way out, and the Stellar Company had to invent it : study the parasite in a [Vaccine](../machines/laboratory]Laboratory[ref] until you understand it well enough to build a [ref=stellaris:items/vaccine.md) from its own structure.
+Milk will not touch it. There is exactly one way out, and the Stellar Company had to invent it : study the parasite in a [Laboratory](../machines/laboratory.md) until you understand it well enough to build a [Vaccine](../items/vaccine.md) from its own structure.
 
 The colony's researchers got there in the end. It was too late for them. It does not have to be too late for you.
 

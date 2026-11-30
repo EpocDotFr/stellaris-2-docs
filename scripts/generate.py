@@ -7,7 +7,7 @@ logging.basicConfig(level=logging.INFO)
 
 heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+)\*{2} *$', re.MULTILINE)
 first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
-refs_regex = re.compile(r'\[ref=stellaris:(?P<target>.+)](?P<text>.+)\[ref]')
+refs_regex = re.compile(r'\[ref=stellaris:(?P<target>[^]]+)](?P<text>.+?)\[ref]')
 
 
 def run() -> None:

@@ -8,7 +8,7 @@ The Pumpjack extracts [Oil](../items/oil.md) out of the ground. It is an essenti
 
 ## How to use:
 Find a chunk that holds oil with the [Oil Finder](../items/oil_finder.md), place the Pumpjack anywhere in that chunk and connect it to a power source. Open its GUI to see how much oil is left underneath. 
-The extracted oil is pushed into any [Fluid Cell](../machines/pipes]Pipe[ref] or tank touching the machine, and can also be drawn out with a bucket or a [ref=stellaris:items/fluid_cell.md). 
+The extracted oil is pushed into any [Pipe](../machines/pipes.md) or tank touching the machine, and can also be drawn out with a bucket or a [Fluid Cell](../items/fluid_cell.md). 
 
 The oil of a chunk is a **finite reserve**. Once a chunk is dry, the Pumpjack stops and you have to move to another deposit. 
 

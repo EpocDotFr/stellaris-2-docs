@@ -4,8 +4,8 @@ The Diesel Generator produces energy by burning diesel. It is the strongest gene
 
 [item=stellaris:diesel_generator scale=5]
 
-Feed it [Fluid Cell](../items/diesel]Diesel[ref] through a [ref=stellaris:machines/pipes]Pipe[ref], a bucket or a [ref=stellaris:items/fluid_cell.md) in its input slot, and it will generate a steady supply of energy for your machines. 
-Diesel is refined from [Fuel Refinery](../items/oil]Oil[ref] in the [ref=stellaris:machines/fuel_refinery.md). 
+Feed it [Diesel](../items/diesel.md) through a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid_cell.md) in its input slot, and it will generate a steady supply of energy for your machines. 
+Diesel is refined from [Oil](../items/oil.md) in the [Fuel Refinery](../machines/fuel_refinery.md). 
 
 
 

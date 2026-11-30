@@ -18,7 +18,7 @@ You need to add **modules** to it.
 You also must wear **all four** for the suit to count. Three pieces protect you from nothing. (Imagine going to the moon without a pants)
 
 
-The suit alone is not **enough either** : it is the oxygen stored in the helmet that you actually breathe. With a filled oxygen module you spend 1 mB per second in vacuum, and you can even breathe underwater. Refill the helmet at an [Fluid Cell](../machines/oxygen]Oxygen Distributor[ref] or from a [ref=stellaris:items/fluid_cell.md) of oxygen held in hand. 
+The suit alone is not **enough either** : it is the oxygen stored in the helmet that you actually breathe. With a filled oxygen module you spend 1 mB per second in vacuum, and you can even breathe underwater. Refill the helmet at an [Oxygen Distributor](../machines/oxygen.md) or from a [Fluid Cell](../items/fluid_cell.md) of oxygen held in hand. 
 
 Effort costs air. Sprinting burns oxygen twice as fast, and flying on the jets burns it four times as fast, so a long flight is paid for in air as well as fuel. 
 
