@@ -19,4 +19,4 @@ accessible in-game.
 
 ## Credits
 
-  - Stellaris 2 (including documentation contents and illustrations) by [st0x0ef](https://github.com/st0x0ef) (MIT License)
+  - Stellaris 2 (including documentation contents and illustrations) by [st0x0ef](https://github.com/st0x0ef) and [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License)
