@@ -16,3 +16,7 @@ accessible in-game.
   2. `pipenv install`
   3. `pipenv run generate`
   4. `pipenv run zensical serve`
+
+## Credits
+
+  - Stellaris 2 (including documentation contents and illustrations) by [st0x0ef](https://github.com/st0x0ef) (MIT License)
