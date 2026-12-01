@@ -12,5 +12,3 @@ It only shines while it has energy. Cut the power and it goes dark without losin
 - Power Consumption : 15 FE every 150 ticks at brightness 1, up to 15 FE every 10 ticks at brightness 15 
 - Brightness Range : 0 to 15 
 - Internal Buffer : 15 000 FE
-
-[item=stellaris:electric_light onlyIcon]

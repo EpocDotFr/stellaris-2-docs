@@ -20,5 +20,3 @@ It moves one stack per second and only looks for a new lander once its own inven
 - Inventory : 30 slots 
 - Search Radius : 5 blocks 
 - Internal Buffer : 45 000 FE
-
-[item=stellaris:cargo_unloader onlyIcon]

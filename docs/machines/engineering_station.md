@@ -23,6 +23,4 @@ This is the only way to install modules.
 
 ## Space Station Planner
 
-Select the space station you want to build, then fill the grid with the eight resources the plan asks for and a Space Station Blueprint alongside them. Check, then plan, and take the finished blueprint out of the slot on the right - fly it up and the station is raised in orbit. 
-
-[item=stellaris:engineering_station onlyIcon]
+Select the space station you want to build, then fill the grid with the eight resources the plan asks for and a Space Station Blueprint alongside them. Check, then plan, and take the finished blueprint out of the slot on the right - fly it up and the station is raised in orbit.

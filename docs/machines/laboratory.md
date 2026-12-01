@@ -30,6 +30,4 @@ Research has six stages. Each successful stage gives you an SD card with a piece
 ## Vaccine
 
 Stage 4 names the last ingredient, so from there you can switch to the Vaccine tab and combine the four ingredients to craft a [Vaccine](../items/vaccine.md), which makes you permanently immune to the infection. 
-Stage 5 only files the complete procedure : it adds nothing to the formula, and its SD card simply recaps the finished recipe. 
-
-[item=stellaris:laboratory onlyIcon]
+Stage 5 only files the complete procedure : it adds nothing to the formula, and its SD card simply recaps the finished recipe.

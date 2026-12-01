@@ -22,5 +22,3 @@ It refines oil into Fuel and Diesel at the same time, and both come out on their
 - Internal Buffer : 192 000 FE
 
 [image=stellaris:textures/gui/fuel_refinery width=96 height=119]
-
-[item=stellaris:fuel_refinery onlyIcon]

@@ -25,5 +25,3 @@ Place the pumpjack carefully! When you break the pumpjack, you get back almost a
 - Power Consumption : 30 FE per mB, so 150 FE/t at full rate 
 - Tank Capacity : 10 000 mB 
 - Internal Buffer : 192 000 FE
-
-[item=stellaris:pumpjack onlyIcon]

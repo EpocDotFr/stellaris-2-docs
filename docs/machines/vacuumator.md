@@ -25,5 +25,3 @@ A can is not one meal : keep adding food to the same can until it reaches its nu
 - Water Produced : 100 mB per can 
 - Water Tank : 4 000 mB 
 - Internal Buffer : 45 000 FE
-
-[item=stellaris:vacuumator onlyIcon]

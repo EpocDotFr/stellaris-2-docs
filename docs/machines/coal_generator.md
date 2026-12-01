@@ -22,5 +22,3 @@ Accepted fuels : Coal, Charcoal and Blocks of Coal.
 - Internal Buffer : 720 000 FE 
 - 1 Coal or Charcoal burns for about 533 ticks, so roughly 24 000 FE 
 - 1 Block of Coal burns ten times longer, so roughly 240 000 FE
-
-[item=stellaris:coal_generator onlyIcon]

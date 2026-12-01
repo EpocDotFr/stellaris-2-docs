@@ -44,5 +44,3 @@ It is also where you charge equipment. Put a Space Suit helmet in its output slo
 
 
 *Fun fact*: a Power Bank keeps its charge when you break it, so you can carry a full one to a site that has no generators yet.
-
-[item=stellaris:cable_t1 onlyIcon]

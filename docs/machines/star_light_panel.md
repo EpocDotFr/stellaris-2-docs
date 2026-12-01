@@ -16,5 +16,3 @@ It also has an item slot : put a chargeable item in it, such as an [Oil Finder](
 - Power Output : 15 FE/t 
 - Item Charging Rate : 150 FE/t 
 - Internal Buffer : 192 000 FE
-
-[item=stellaris:star_light_panel onlyIcon]

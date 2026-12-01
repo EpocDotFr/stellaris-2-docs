@@ -24,5 +24,3 @@ Send the oxygen to an [Oxygen Distributor](../machines/oxygen.md) to fill a seal
 - Oxygen Production : 5 mB/t 
 - Tank Capacity : 10 000 mB each 
 - Internal Buffer : 192 000 FE
-
-[item=stellaris:electrolyzer onlyIcon]

@@ -36,5 +36,3 @@ While powered, it adds its own 3 x 3 chunks to the area a distributor is allowed
 
 
 *Fun fact*: fire cannot burn without oxygen. A torch is fine, but flames go out instantly outside an oxygenated room, and normal crops refuse to grow or even to be planted. Use a [Space Farm](../machines/space_farm.md) to farm without air.
-
-[item=stellaris:oxygen_distributor onlyIcon]

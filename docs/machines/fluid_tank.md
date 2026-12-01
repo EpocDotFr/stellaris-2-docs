@@ -15,5 +15,3 @@ One tank holds one kind of fluid at a time.
 ## Stats
 
 - Tier 1 Capacity : 5 000 mB
-
-[item=stellaris:fluid_tank_t1 onlyIcon]

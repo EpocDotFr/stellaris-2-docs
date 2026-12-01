@@ -13,5 +13,3 @@ Cables carry energy, never fluids. For fluids use [Pipes](../machines/pipes.md) 
 ## Stats
 
 - Transfer Rate : 300 FE/t
-
-[item=stellaris:cable_t1 onlyIcon]

@@ -21,5 +21,3 @@ Space Farms are blocks that let you grow crops where nothing should grow. Normal
 Break a space farm and it gives back the dirt or the water you put in it.
 
 *Fun fact*: a Space Farm grows its crop with its own internal clock, so it keeps working in complete vacuum. No [Oxygen Distributor](../machines/oxygen.md) needed, and it replants by itself, so a row of them is a fully automatic farm on the Moon.
-
-[item=stellaris:space_farm onlyIcon]
