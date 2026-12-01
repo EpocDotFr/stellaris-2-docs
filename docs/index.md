@@ -9,4 +9,5 @@ able to view the documentation on one screen while playing on another; and being
 ## Credits
 
 Stellaris 2 and all this documentation's contents are made by [st0x0ef](https://github.com/st0x0ef) and
-[contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License).
+[contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License). This site by
+[Maxime "Epoc" Gross](https://epoc.fr), MIT-licensed too.

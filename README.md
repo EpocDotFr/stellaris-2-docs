@@ -9,7 +9,6 @@ accessible in-game.
 
   - Python >= 3.14
   - [Pipenv](https://pipenv.pypa.io/en/latest/)
-  - Minecraft and the [IconExporter](https://www.curseforge.com/minecraft/mc-mods/iconexporter) mod
 
 ## Installation
 
@@ -39,10 +38,6 @@ Alternatively, serving the docs locally with autoreload on change:
 ```shell
 pipenv run zensical serve
 ```
-
-### Exporting items
-
-> TODO
 
 ## Credits
 
