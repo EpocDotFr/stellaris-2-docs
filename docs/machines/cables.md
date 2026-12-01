@@ -8,8 +8,6 @@ Connect generators such as the [Solar Panel](../machines/solar_panel.md), the [C
 
 Cables carry energy, never fluids. For fluids use [Pipes](../machines/pipes.md) instead. 
 
-
-
 ## Stats
 
 - Transfer Rate : 300 FE/t

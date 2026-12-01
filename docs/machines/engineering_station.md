@@ -6,20 +6,14 @@ The Engineering Station is the workbench of the whole mod. Everything you fly, d
 
 It has three tabs. 
 
-
-
 ## Rocket Station
 
 Lay out the parts of a [Rocket](../rocket/rocket.md) in the shape of a rocket : a nose cone on top, titanium ingots for the body, fins on the sides and an engine at the bottom. The assembled rocket appears in the result slot. 
-
-
 
 ## Upgrade Station
 
 Put a Rocket, a [Rover](../items/rover.md) or any piece of a [Space Suit](../items/space_suit.md) in the left slot and a matching module in the middle slot. The upgraded item comes out on the right, keeping the modules it already had. 
 This is the only way to install modules. 
-
-
 
 ## Space Station Planner
 

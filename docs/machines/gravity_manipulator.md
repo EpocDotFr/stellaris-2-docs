@@ -4,8 +4,6 @@ The Gravity Manipulator changes the gravity of the chunk it stands in. It is wha
 
 ![](../images/rendered_blocks/gravity_manipulator.png){ width="96" height="96" }
 
-
-
 ## How to use
 Place the Gravity Manipulator in the chunk you want to fix, connect it to a power source, then open the GUI and pick the gravity you want. Everything standing in that chunk falls at the new value : jump height, fall speed and fall damage all follow. 
 
@@ -14,8 +12,6 @@ It only works while it has energy. Cut the power and the chunk goes back to the 
 If several manipulators sit in the same chunk, their corrections are averaged. 
 
 ![](../images/gui/gravity_manipulator_gui.png){ width="145" height="96" }
-
-
 
 ## Stats
 

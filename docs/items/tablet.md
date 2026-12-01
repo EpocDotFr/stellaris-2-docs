@@ -6,15 +6,11 @@ The Tablet is the companion The Stellar Company hands to every astronaut. You ar
 
 ## How to use
 
-
 - Right-click with the tablet in hand to open it. 
 - Sneak and right-click a **block** to jump straight to that block's page. 
 - In your inventory, pick up an item and drop it onto the tablet to open the page of that item. 
 
-
-
 ## Applications
-
 
 - **Wiki** : these pages. Every machine, item, mob and rocket part of the mod. 
 - **SD Card reader** : reads the [SD Cards](../items/sd_card.md) you find in the structures of the Moon and of Earth. 

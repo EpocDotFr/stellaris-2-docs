@@ -8,8 +8,6 @@ Search the chests of the structures scattered across the worlds and you will fin
 
 Research at the [Laboratory](../machines/laboratory.md) also rewards you with one card per stage. 
 
-
-
 ## How do you read it?
 The Stellar Company has developed a special application to read them. Open your [Tablet](../items/tablet.md) and launch the SD Card reader. 
 

@@ -4,14 +4,10 @@ The Solar Panel is a basic power generator that runs on sunlight. It never needs
 
 ![](../images/rendered_blocks/solar_panel.png){ width="96" height="96" }
 
-
-
 ## How to use
 Place the solar panel where the block directly above it can see the sky, and connect it to your power grid. It produces energy during the day and stops at night. Pair it with a [Star Light Panel](../machines/star_light_panel.md) to cover the night. 
 
 It also has an item slot : put a chargeable item in it, such as an [Oil Finder](../items/oil_finder.md) or a [Space Suit](../items/space_suit.md) helmet, and the panel will refill it. 
-
-
 
 ## Stats
 

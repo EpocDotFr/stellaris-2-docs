@@ -10,7 +10,6 @@ The chain starts with [Oil](../items/oil.md), which you locate with the [Oil Fin
 
 The [Fuel Refinery](../machines/fuel_refinery.md) then splits oil into both at once : every 10 mB of oil becomes 5 mB of Fuel and 5 mB of Diesel. 
 
-
 - **Diesel** feeds the [Diesel Generator](../machines/diesel_generator.md) and the [Rover](../items/rover.md). 
 - **Fuel** is what a [Rocket](../rocket/rocket.md) burns to reach space. One launch costs 1 000 mB, and a rocket tank holds 3 000 mB. 
 

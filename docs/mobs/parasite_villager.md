@@ -9,18 +9,12 @@ Every hit it lands infects you for 16 seconds and slows you down for 4 seconds.
 
 Kill one and there is a 35% chance a [Lunar Parasite](../mobs/parasite.md) crawls out of the corpse. 
 
-
-
 ## Evolution
 
 Beware! After about two minutes of life, a wounded Parasite Villager (below 70% health) can evolve at any moment into an [Evolved Parasite Villager](../mobs/evolved_parasite_villager.md). 
 Finishing them off quickly is safer than leaving them injured. 
 
-
-
 They do not spawn randomly on the Moon : you will meet them inside Moon villages and other lunar structures. 
-
-
 
 Stats : 
 

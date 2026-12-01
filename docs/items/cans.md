@@ -6,16 +6,12 @@ Cans are used to store food. You fill them with the [Vacuumator](../machines/vac
 
 Cans are the only way to eat in space. On a planet without a breathable atmosphere, no ordinary food can be swallowed at all. 
 
-
-
 ## How to eat a can
 
 Hold the can and right-click it. You need something to drink to get the food down : 
 
 - A [Fluid Cell](../items/fluid_cell.md) filled with **water**, anywhere in your inventory. Each can uses 100 mB, so a full cell lasts 30 meals. 
 - Or a **potion** held in your other hand, for example a simple water bottle. It is used up. While you hold a can, the potion itself cannot be drunk, so nothing is wasted. 
-
-
 
 ## Sizes and colors
 

@@ -6,21 +6,15 @@ The Vaccine is your cure against the parasite infection that spreads on the Moon
 
 The [Lunar Parasite](../mobs/parasite.md) latches onto you and inflicts the infection, which damages you at random for as long as it lasts. [Parasite Villagers](../mobs/parasite_villager.md) and their evolved form spread it too. To fight back, you must research a cure. 
 
-
-
 ## Step 1 - Collect
 
 Kill Lunar Parasites yourself to get Parasites, and store them in a Pathogen Storage Cell (right-click with the cell in hand). 
 
 [item=stellaris:pathogen_storage_cell]
 
-
-
 ## Step 2 - Research
 
 Feed the filled cell to the [Laboratory](../machines/laboratory.md) and run the research stages. The fourth one names the last ingredient, so the vaccine can be crafted from stage 4 onwards. 
-
-
 
 ## Step 3 - Craft
 
@@ -30,8 +24,6 @@ In the Laboratory's Vaccine tab, combine :
 - A Blue Plasma 
 - A Lunar Parasite Tooth 
 - A Lunar Crawler Spike Cluster 
-
-
 
 ## Step 4 - Use
 

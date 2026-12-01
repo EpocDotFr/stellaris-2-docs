@@ -9,15 +9,10 @@ It also hunts villagers, and a villager it latches onto is transformed into a [P
 
 Parasites spawn all over the Moon, but they are far more common underground than on the surface. 
 
-
-
 ## Drops
-
 
 - A Parasite, only when you kill it yourself. Store those in a Pathogen Storage Cell to research the [Vaccine](../items/vaccine.md). 
 - A Lunar Parasite Tooth, 20% of the time. 
-
-
 
 Stats : 
 

@@ -7,8 +7,6 @@ The Diesel Generator produces energy by burning diesel. It is the strongest gene
 Feed it [Diesel](../items/diesel.md) through a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid_cell.md) in its input slot, and it will generate a steady supply of energy for your machines. 
 Diesel is refined from [Oil](../items/oil.md) in the [Fuel Refinery](../machines/fuel_refinery.md). 
 
-
-
 ## Stats
 
 - Fuel : Diesel only 

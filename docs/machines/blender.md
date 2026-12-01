@@ -14,8 +14,6 @@ Every crafting recipe that is not a shaped pattern can be made here, plus the bl
 
 [image=stellaris:textures/gui/blender width=96 height=100]
 
-
-
 ## Stats
 
 - Internal Buffer : 90 000 FE

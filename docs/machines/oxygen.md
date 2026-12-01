@@ -16,8 +16,6 @@ The room is filled by air spreading from the distributor through every block you
 
 Oxygen is only spent on breathing : 1 mB per living creature standing in the room, each update. An empty room costs nothing but the energy. A player wearing a full [Space Suit](../items/space_suit.md) with oxygen in the helmet breathes from the suit instead and costs the distributor nothing. 
 
-
-
 ## Stats
 
 - Energy Consumption : 15 FE per update, by default one update per second 
@@ -32,7 +30,5 @@ Oxygen is only spent on breathing : 1 mB per living creature standing in the roo
 The oxygen propagator extends the reach of a distributor. It needs energy, but no oxygen of its own. 
 
 While powered, it adds its own 3 x 3 chunks to the area a distributor is allowed to fill, as long as it stands inside an area that is already allowed. Air inside those chunks does not count against the distributor's own 3 x 3 budget, so chaining several of them runs air down a long corridor or across a big base with no total limit. An unpowered propagator adds nothing. 
-
-
 
 *Fun fact*: fire cannot burn without oxygen. A torch is fine, but flames go out instantly outside an oxygenated room, and normal crops refuse to grow or even to be planted. Use a [Space Farm](../machines/space_farm.md) to farm without air.

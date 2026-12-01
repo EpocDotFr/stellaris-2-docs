@@ -8,8 +8,6 @@ Use them to route oil, fuel, diesel, water, oxygen and hydrogen - for example fr
 
 Pipes carry fluids, never energy. For energy use [Cables](../machines/cables.md) instead. 
 
-
-
 ## Stats
 
 - Transfer Rate : 250 mB/t in and out 

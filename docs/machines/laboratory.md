@@ -6,8 +6,6 @@ The Laboratory is where you study the parasite infection and develop a cure.
 
 It has two tabs : a Research tab and a Vaccine tab. 
 
-
-
 ## Research
 
 Kill [Lunar Parasites](../mobs/parasite.md) yourself to collect Parasites, then right-click with a Pathogen Storage Cell in hand to load every Parasite in your inventory into the cell. One cell holds up to 500. 
@@ -24,8 +22,6 @@ Research has six stages. Each successful stage gives you an SD card with a piece
 - Reaching stage 3 : 300 parasites 
 - Reaching stage 4 : 400 parasites 
 - Reaching stage 5 : 500 parasites 
-
-
 
 ## Vaccine
 

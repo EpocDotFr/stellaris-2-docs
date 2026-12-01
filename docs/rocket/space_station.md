@@ -14,6 +14,4 @@ Then carry the planned blueprint up with you. Put it **anywhere in your [Rocket]
 
 Stations come with an [Antenna](../machines/antenna.md) already built in, so once yours is up it becomes a landing waypoint you can fly back to. 
 
-
-
 Orbit has no air and almost no gravity, so before you move in, bring an [Oxygen Distributor](../machines/oxygen.md) to make it breathable and a [Gravity Manipulator](../machines/gravity_manipulator.md) to make it walkable.

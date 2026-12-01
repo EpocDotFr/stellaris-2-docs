@@ -11,8 +11,6 @@ Its tank is generous, so one bucket takes you a very long way. Drive carefully t
 
 To pick it back up, hit the empty rover while sneaking. It keeps its fuel and modules, but everything in its inventory drops on the ground. 
 
-
-
 ## Modules
 
 Install modules at the [Engineering Station](../machines/engineering_station.md), in the Upgrade Station tab. The rover shares two of the [Rocket Modules](../rocket/rocket_modules.md) and has two of its own, all found in the chests of Moon Spheres. 
@@ -23,8 +21,6 @@ Install modules at the [Engineering Station](../machines/engineering_station.md)
 - **Rover Speed Module** : multiplies the top speed by 1.5. 
 
 Note that the tank only holds one kind of fuel at a time. **Empty it** before switching motors.
-
-
 
 Stats : 
 

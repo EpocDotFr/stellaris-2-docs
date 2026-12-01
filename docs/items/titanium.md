@@ -11,8 +11,6 @@ Its hardness allows the [rocket](../rocket/rocket.md) to survive the extreme tem
 Titanium ore is found on **both Earth and the Moon**, below y = 32. On Earth it also appears in its deepslate form. Mine it for Raw Titanium, then smelt or blast it into an ingot. 
 Nuggets, blocks, plating blocks, slabs, stairs and pillars all exist, and eight Titanium Plating Blocks in a ring make a [Rocket Launch Pad](../rocket/rocket_launch_pad.md). 
 
-
-
 ## Titanium tools
 
 A full tool set can be forged from it, sitting between iron and diamond. 

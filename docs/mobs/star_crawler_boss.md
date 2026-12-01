@@ -10,8 +10,6 @@ Something grew up guarding it. The [Star Crawlers](../mobs/star_crawler.md) that
 
 The [Aliens](../mobs/alien.md) who trade at the sphere's edge were not surprised by the parasite when we showed them a sample. They recoiled, and paid us to keep it away from them. They have watched this blight hollow out other worlds. Whatever the sphere is, they knew about it first.
 
-
-
 ## What we know
 
 Come within 48 blocks and it knows. It turns, and it roars, and it will not be hurried.
@@ -21,8 +19,6 @@ Where the thing in the dungeon is soft and swollen, this one is plated. Hits ski
 It reads the distance between you and picks its answer accordingly, and it learns more answers as the fight wears on. Close in and it smashes the ground. Give it room and it charges. And at some point it will leave the ground entirely and come down on top of you - that is the one that ends fights.
 
 There is no safe range. There are only trades.
-
-
 
 ## Stats
 

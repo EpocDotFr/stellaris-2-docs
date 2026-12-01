@@ -10,8 +10,6 @@ The smaller parasites answer to it. They do not hunt for themselves; they bring 
 
 Doctor Vey carried the last of her vaccine down to the core herself. If the infection was thickest anywhere, she reasoned, that was where the cure had to reach. She did not come back up. Her final log ends with four words : *end it at the source*.
 
-
-
 ## What we know
 
 It does not breathe, and it cannot catch the thing it spreads. Its presence is felt from 48 blocks away, long before you see it.
@@ -24,14 +22,10 @@ And when it roars, the tunnels answer. For a quarter of a minute it hits twice a
 
 Its ray is the thing that kills. A shield turned into the beam takes barely a quarter off it. In the last stage the ray comes sooner.
 
-
-
 ## Drops
 
 - 4 to 8 Lunar Parasite Teeth 
 - 8 to 16 Amethyst Shards
-
-
 
 ## Stats
 

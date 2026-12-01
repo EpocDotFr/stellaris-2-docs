@@ -4,8 +4,6 @@ The Vacuumator is the machine that seals food into [Cans](../items/cans.md), the
 
 ![](../images/rendered_blocks/vacuumator.png){ width="96" height="96" }
 
-
-
 ## How to use
 Place the vacuumator and power it. Put any food in the food slot and an empty can in the can slot, and the canned food appears in the result slot. 
 Hoppers work too : one on top feeds the food and the can, one underneath pulls the finished can out. 
@@ -15,8 +13,6 @@ Canning also condenses water out of the food. That water fills the machine's own
 A can is not one meal : keep adding food to the same can until it reaches its nutrition limit. 
 
 [image=stellaris:textures/gui/vacuumator width=96 height=119]
-
-
 
 ## Stats
 

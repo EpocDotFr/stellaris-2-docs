@@ -4,14 +4,10 @@ The Cargo Unloader empties a lander for you, so you never have to climb into the
 
 ![](../images/rendered_blocks/cargo_unloader.png){ width="96" height="96" }
 
-
-
 ## How to use
 Charge the cargo unloader with energy and place it where you expect a lander to touch down, for instance next to a launchpad. As soon as a lander lands within 5 blocks, the unloader starts pulling everything out of it : first the rocket itself and its fuel slots, then the rest of the cargo. 
 
 It moves one stack per second and only looks for a new lander once its own inventory has been emptied, so remember to clear it out. 
-
-
 
 ## Stats
 

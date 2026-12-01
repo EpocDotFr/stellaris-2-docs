@@ -10,8 +10,6 @@ Each world pulls with its own strength, given in m/s² :
 - [The Moon](../planets/moon.md) : 1.62, about six times weaker 
 - Earth Orbit : 0.5
 
-
-
 ## What changes
 
 Gravity is not only a jump height. Three things move together when it drops : 
@@ -23,8 +21,6 @@ Gravity is not only a jump height. Three things move together when it drops :
 On the Moon this combination is generous. A drop that would break your legs at home is a short hop, and it is easy to get used to it — which is exactly the problem the first time you come back to Earth carrying a full inventory.
 
 It is not just you, either. Arrows, thrown potions, falling blocks, dropped items, experience orbs, boats, minecarts and primed TNT all fall at the local rate. Arrows in particular travel much flatter on the Moon and drop off far later than you will expect.
-
-
 
 ## Changing it
 

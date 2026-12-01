@@ -11,8 +11,6 @@ Each cycle it swallows the source block below it and stores 1 000 mB of water, t
 
 Because the source block is consumed, build the pump over an infinite water source so the water flows back and the pump never runs dry. 
 
-
-
 ## Stats
 
 - Power Consumption : 1 500 FE per 1 000 mB pumped 

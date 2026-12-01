@@ -9,22 +9,16 @@ Every world you can reach has its own gravity, its own atmosphere and its own we
 Gravity 9.81. It has oxygen, so you can breathe, eat, farm and light fires freely. 
 [Titanium](../items/titanium.md) and [Oil](../items/oil.md) are both found here. 
 
-
-
 ## Earth Orbit
 
 Gravity 0.5. No oxygen. Temperature -270 degrees, day and night. 
 This is the only place where you may build a space station. 
-
-
 
 ## The Moon
 
 Gravity 1.62. No oxygen. Temperature +123 degrees during the day and -233 at night. 
 It holds [Titanium](../items/titanium.md), the only [Desh](../items/desh.md) in the game, iron in its stone, [Blue Liquid](../items/blue_liquid.md) lakes, and the villages, spheres and dungeons where the [SD Cards](../items/sd_card.md) are hidden. 
 It is also where the [Lunar Parasite](../mobs/parasite.md) lives. 
-
-
 
 ## Surviving off Earth
 

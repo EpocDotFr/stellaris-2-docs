@@ -10,8 +10,6 @@ You start the descent sitting inside it, together with your rocket, its fuel and
 
 After the landing the lander stays on the ground as a container holding the rocket and your cargo. Empty it by hand, or let a [Cargo Unloader](../machines/cargo_unloader.md) placed nearby pull everything out for you. We really recommend you to take back your rocket if you want to [tl=tooltip.wiki.stellaris.want_back_home]go back home[tl].
 
-
-
 Stats : 
 
 - Inventory : 30 slots 

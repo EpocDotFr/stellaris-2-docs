@@ -19,7 +19,6 @@ Here is a list of the Moon's creatures:
 - [Star Crawler Boss](../mobs/star_crawler_boss.md)
 - [Heart of Luna](../mobs/heart_of_luna.md)
 
-
 But, if humanity went to the Moon, it is because of its resources.
 
 - [Titanium](../items/titanium.md)
