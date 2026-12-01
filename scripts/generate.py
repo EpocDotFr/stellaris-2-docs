@@ -10,6 +10,7 @@ heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+?)[ :]*\*{2}[ :]*$', re.MULTIL
 first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
 refs_regex = re.compile(r'\[ref=stellaris:(?P<target>[^]]+)](?P<text>.+?)\[ref]')
 images_regex = re.compile(r'\[image=stellaris:textures/wiki/(?P<target>[^ \]]+)(?P<params>[^]]*)]')
+items_icon_only_regex = re.compile(r'\[item=[^\]]*\bonlyIcon\b[^\]]*\]')
 
 
 def replace_image(match: re.Match) -> str:
@@ -82,9 +83,10 @@ def run() -> None:
         content = first_list_item_regex.sub(r'\g<prev_line>\n\n\g<first_item>', content)
         content = refs_regex.sub(r'[\g<text>](../\g<target>.md)', content)
         content = images_regex.sub(replace_image, content)
+        content = items_icon_only_regex.sub('', content)
 
         with open(dest_filename, 'w') as f:
-            f.write(f'# {title}\n\n{content}')
+            f.write(f'# {title}\n\n{content.strip()}')
 
 
 if __name__ == '__main__':
