@@ -12,7 +12,7 @@ Canning also condenses water out of the food. That water fills the machine's own
 
 A can is not one meal : keep adding food to the same can until it reaches its nutrition limit. 
 
-[image=stellaris:textures/gui/vacuumator width=96 height=119]
+![](../images/gui/vacuumator.png){ width="96" height="119" }
 
 ## Stats
 

@@ -17,4 +17,4 @@ It refines oil into Fuel and Diesel at the same time, and both come out on their
 - Tank Capacity : 10 000 mB each 
 - Internal Buffer : 192 000 FE
 
-[image=stellaris:textures/gui/fuel_refinery width=96 height=119]
+![](../images/gui/fuel_refinery.png){ width="96" height="119" }

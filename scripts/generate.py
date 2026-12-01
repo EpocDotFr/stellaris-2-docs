@@ -9,7 +9,7 @@ logging.basicConfig(level=logging.INFO)
 heading_2_regex = re.compile(r'^ *\*{2}(?P<text>.+?)[ :]*\*{2}[ :]*$', re.MULTILINE)
 first_list_item_regex = re.compile(r'^(?!-)(?P<prev_line>.*)\r?\n(?P<first_item>-.*)', re.MULTILINE)
 refs_regex = re.compile(r'\[ref=stellaris:(?P<target>[^]]+)](?P<text>.+?)\[ref]')
-images_regex = re.compile(r'\[image=stellaris:textures/wiki/(?P<target>[^ \]]+)(?P<params>[^]]*)]')
+images_regex = re.compile(r'\[image=stellaris:textures/(?P<target>[^ \]]+)(?P<params>[^]]*)]')
 items_icon_only_regex = re.compile(r'\[item=[^\]]*\bonlyIcon\b[^\]]*\]')
 extra_lines_regex = re.compile(r'\n{3,}')
 
@@ -19,7 +19,9 @@ def replace_image(match: re.Match) -> str:
 
     target = groups.get('target')
 
-    ret = f'![](../images/{target}.png)'
+    ret = '![](../images/{}.png)'.format(
+        target if target.startswith('gui/') else target.removeprefix('wiki/')
+    )
 
     raw_params = groups.get('params', '').strip()
 
@@ -52,9 +54,13 @@ def run() -> None:
 
     resources_dir = stellaris_dir / 'common/src/main/resources'
     wiki_assets_dir = resources_dir / 'assets/stellaris/textures/wiki'
+    gui_textures_dir = resources_dir / 'assets/stellaris/textures/gui'
     infos_dir = resources_dir / 'data/stellaris/wiki/infos'
 
     copytree(wiki_assets_dir, docs_dir / 'images', dirs_exist_ok=True)
+
+    for gui_texture in gui_textures_dir.glob('*.png'):
+        gui_texture.copy_into(docs_dir / 'images/gui')
 
     for filename in infos_dir.glob('**/**.md'):
         logging.info(filename)

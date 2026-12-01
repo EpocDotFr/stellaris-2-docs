@@ -12,7 +12,7 @@ One press blends everything the grid can manage at once : 6 quartz and 3 coal co
 
 Every crafting recipe that is not a shaped pattern can be made here, plus the blender's own recipes.
 
-[image=stellaris:textures/gui/blender width=96 height=100]
+![](../images/gui/blender.png){ width="96" height="100" }
 
 ## Stats
 
