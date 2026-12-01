@@ -1,6 +1,7 @@
 from shutil import copytree
 from pathlib import Path
 import logging
+import json
 import re
 
 
@@ -12,6 +13,9 @@ refs_regex = re.compile(r'\[ref=stellaris:(?P<target>[^]]+)](?P<text>.+?)\[ref]'
 images_regex = re.compile(r'\[image=stellaris:textures/(?P<target>[^ \]]+)(?P<params>[^]]*)]')
 items_icon_only_regex = re.compile(r'\[item=[^\]]*\bonlyIcon\b[^\]]*\]')
 extra_lines_regex = re.compile(r'\n{3,}')
+tooltips_regex = re.compile(r'\[tl=(?P<key>[^]]+)](?P<text>.+?)\[tl]')
+
+translations = {}
 
 
 def replace_image(match: re.Match) -> str:
@@ -51,20 +55,35 @@ def replace_ref(match: re.Match) -> str:
     groups = match.groupdict()
 
     text = groups.get('text')
-    target = groups.get('target').replace('_', '-')
+    target = groups.get('target', '').replace('_', '-')
 
     return f'[{text}](../{target}.md)'
 
 
+def replace_tooltip(match: re.Match) -> str:
+    groups = match.groupdict()
+
+    key = translations.get(groups.get('key'))
+    text = groups.get('text')
+
+    return f'<abbr title="{key}">{text}</abbr>'
+
+
 def run() -> None:
+    global translations
+
     root_dir = Path(__file__).parent.parent
     stellaris_dir = root_dir / 'stellaris'
     docs_dir = root_dir / 'docs'
 
     resources_dir = stellaris_dir / 'common/src/main/resources'
+    translations_dir = resources_dir / 'assets/stellaris/lang'
     wiki_assets_dir = resources_dir / 'assets/stellaris/textures/wiki'
     gui_textures_dir = resources_dir / 'assets/stellaris/textures/gui'
     infos_dir = resources_dir / 'data/stellaris/wiki/infos'
+
+    with (translations_dir / 'en_us.json').open('r') as f:
+        translations = json.load(f)
 
     copytree(wiki_assets_dir, docs_dir / 'images', dirs_exist_ok=True)
 
@@ -101,6 +120,7 @@ def run() -> None:
         content = images_regex.sub(replace_image, content)
         content = items_icon_only_regex.sub('', content)
         content = extra_lines_regex.sub('\n\n', content)
+        content = tooltips_regex.sub(replace_tooltip, content)
 
         with open(str(dest_filename).replace('_', '-'), 'w') as f:
             f.write(f'# {title}\n\n{content.strip()}')

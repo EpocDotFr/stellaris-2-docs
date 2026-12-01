@@ -1,6 +1,6 @@
 # Earth
 
-Earth! Or like we call it in the company : [tl=tooltip.wiki.stellaris.home]Home[tl].
+Earth! Or like we call it in the company : <abbr title="Home, a place where I can go...">Home</abbr>.
 
 It's where everything started.
 

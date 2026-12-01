@@ -4,7 +4,7 @@ This is a Parasite Villager. Scientists have discovered that the [parasite](../m
 
 [entity=stellaris:parasite_affected_villager scale=25 width=150 height=100]
 
-It never hunts on its own : it only [tl=tooltip.wiki.stellaris.strikes_back]strikes back[tl] at whoever hurts it first. 
+It never hunts on its own : it only <abbr title="Like The Empire">strikes back</abbr> at whoever hurts it first. 
 Every hit it lands infects you for 16 seconds and slows you down for 4 seconds. 
 
 Kill one and there is a 35% chance a [Lunar Parasite](../mobs/parasite.md) crawls out of the corpse. 
