@@ -4,7 +4,7 @@ A bare [Rocket](../rocket/rocket.md) flies, but it does not do much else. Module
 
 [item=stellaris:cargo_module]
 
-Install them in the Upgrade tab of the [Engineering Station](../machines/engineering_station.md) : rocket on the left, module in the middle, upgraded rocket on the right. The modules stay on the rocket item, so they survive landings and rebuilds. 
+Install them in the Upgrade tab of the [Engineering Station](../machines/engineering-station.md) : rocket on the left, module in the middle, upgraded rocket on the right. The modules stay on the rocket item, so they survive landings and rebuilds. 
 
 ## Cargo Module
 

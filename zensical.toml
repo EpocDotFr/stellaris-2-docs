@@ -1,4 +1,5 @@
 [project]
+use_directory_urls = false
 site_url = "https://epocdotfr.github.io/stellaris-2-docs/"
 site_name = "Stellaris 2 documentation"
 site_description = "Because docs of the Minecraft mod Stellaris 2 should not solely be accessible in-game"

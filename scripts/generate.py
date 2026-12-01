@@ -47,6 +47,15 @@ def replace_image(match: re.Match) -> str:
     return ret
 
 
+def replace_ref(match: re.Match) -> str:
+    groups = match.groupdict()
+
+    text = groups.get('text')
+    target = groups.get('target').replace('_', '-')
+
+    return f'[{text}](../{target}.md)'
+
+
 def run() -> None:
     root_dir = Path(__file__).parent.parent
     stellaris_dir = root_dir / 'stellaris'
@@ -88,12 +97,12 @@ def run() -> None:
 
         content = heading_2_regex.sub(r'## \g<text>', raw_content)
         content = first_list_item_regex.sub(r'\g<prev_line>\n\n\g<first_item>', content)
-        content = refs_regex.sub(r'[\g<text>](../\g<target>.md)', content)
+        content = refs_regex.sub(replace_ref, content)
         content = images_regex.sub(replace_image, content)
         content = items_icon_only_regex.sub('', content)
         content = extra_lines_regex.sub('\n\n', content)
 
-        with open(dest_filename, 'w') as f:
+        with open(str(dest_filename).replace('_', '-'), 'w') as f:
             f.write(f'# {title}\n\n{content.strip()}')
 
 

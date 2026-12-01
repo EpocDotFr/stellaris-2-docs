@@ -12,7 +12,7 @@ Lay out the parts of a [Rocket](../rocket/rocket.md) in the shape of a rocket : 
 
 ## Upgrade Station
 
-Put a Rocket, a [Rover](../items/rover.md) or any piece of a [Space Suit](../items/space_suit.md) in the left slot and a matching module in the middle slot. The upgraded item comes out on the right, keeping the modules it already had. 
+Put a Rocket, a [Rover](../items/rover.md) or any piece of a [Space Suit](../items/space-suit.md) in the left slot and a matching module in the middle slot. The upgraded item comes out on the right, keeping the modules it already had. 
 This is the only way to install modules. 
 
 ## Space Station Planner

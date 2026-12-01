@@ -24,6 +24,6 @@ It is not just you, either. Arrows, thrown potions, falling blocks, dropped item
 
 ## Changing it
 
-A [Gravity Manipulator](../machines/gravity_manipulator.md) overrides gravity for the chunk it stands in, anywhere from 0 to 20, for as long as it has power. That is how a space station is made to feel like home, and how you keep your footing somewhere that has none.
+A [Gravity Manipulator](../machines/gravity-manipulator.md) overrides gravity for the chunk it stands in, anywhere from 0 to 20, for as long as it has power. That is how a space station is made to feel like home, and how you keep your footing somewhere that has none.
 
 Cut the power and the chunk falls straight back to the planet's natural value.

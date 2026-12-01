@@ -1,6 +1,6 @@
 # Evolved Parasite Villager
 
-This is an Evolved Parasite Villager. It is the evolved form of the [Parasite Villager](../mobs/parasite_villager.md).
+This is an Evolved Parasite Villager. It is the evolved form of the [Parasite Villager](../mobs/parasite-villager.md).
 
 [entity=stellaris:parasite_affected_villager_evolved scale=25 width=150 height=100]
 

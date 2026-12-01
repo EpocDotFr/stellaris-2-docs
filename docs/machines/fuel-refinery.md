@@ -5,7 +5,7 @@ The Fuel Refinery is the machine that turns [Oil](../items/oil.md) into the two 
 ![](../images/rendered_blocks/fuel_refinery.png){ width="96" height="96" }
 
 ## How to use
-Place the fuel refinery, power it, then feed oil into its input tank with a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid_cell.md). 
+Place the fuel refinery, power it, then feed oil into its input tank with a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid-cell.md). 
 It refines oil into Fuel and Diesel at the same time, and both come out on their own side : Fuel leaves through the face on the machine's right, Diesel through the face on its left. You can also pull them out with a container in the matching slots. 
 
 ## Stats

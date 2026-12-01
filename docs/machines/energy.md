@@ -8,7 +8,7 @@ Every number in this wiki assumes the default energy multiplier (x15). A server 
 
 ## Everything has a buffer
 
-A machine is not wired to a generator the way a lamp is wired to a socket. Every machine, every generator and every [Power Bank](../machines/power_bank.md) holds its own private pool of energy, and all a [Cable](../machines/cables.md) does is move energy from a fuller buffer to an emptier one.
+A machine is not wired to a generator the way a lamp is wired to a socket. Every machine, every generator and every [Power Bank](../machines/power-bank.md) holds its own private pool of energy, and all a [Cable](../machines/cables.md) does is move energy from a fuller buffer to an emptier one.
 
 That has one consequence worth remembering : a machine keeps running for a while after you cut its power, because it is spending what it had already stored. A [Oxygen Distributor](../machines/oxygen.md) sitting on a full 192 000 FE buffer will keep a room breathable long after the generator has gone out.
 
@@ -16,10 +16,10 @@ That has one consequence worth remembering : a machine keeps running for a while
 
 Four generators, in rough order of how much trouble they are : 
 
-- [Solar Panel](../machines/solar_panel.md) : 15 FE/t, and only while the sun is on it. 
-- [Star Light Panel](../machines/star_light_panel.md) : 15 FE/t, the version that works out in space. 
-- [Coal Generator](../machines/coal_generator.md) : 45 FE/t, burning coal. 
-- [Diesel Generator](../machines/diesel_generator.md) : 75 FE/t, burning [Diesel](../items/diesel.md), at 375 FE per mB. 
+- [Solar Panel](../machines/solar-panel.md) : 15 FE/t, and only while the sun is on it. 
+- [Star Light Panel](../machines/star-light-panel.md) : 15 FE/t, the version that works out in space. 
+- [Coal Generator](../machines/coal-generator.md) : 45 FE/t, burning coal. 
+- [Diesel Generator](../machines/diesel-generator.md) : 75 FE/t, burning [Diesel](../items/diesel.md), at 375 FE per mB. 
 
 A single diesel generator at 75 FE/t is enough to run one Electrolyzer or Fuel Refinery, or a distributor, a propagator and a few lights. Bases grow by adding generators, not by finding a bigger one.
 

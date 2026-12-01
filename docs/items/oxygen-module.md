@@ -14,7 +14,7 @@ But be careful, sprinting and swimming burns oxygen twice as fast, and flying on
 __TATHAN, Philosopher and Astronaut, 2026__
 
 ## How to store oxygen
-The module stores oxygen in your **helmet**, and you can refill it at an [Oxygen Distributor](../machines/oxygen.md) or from a [Fluid Cell](../items/fluid_cell.md) of oxygen held in hand.
+The module stores oxygen in your **helmet**, and you can refill it at an [Oxygen Distributor](../machines/oxygen.md) or from a [Fluid Cell](../items/fluid-cell.md) of oxygen held in hand.
 
 ## Tiers
 The module has three tiers that allows to you to carry more oxygen in your helmet : 1 200, 3 600 or 6 000 mB.

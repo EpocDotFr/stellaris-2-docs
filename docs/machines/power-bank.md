@@ -1,0 +1,12 @@
+# Power Bank
+
+The Power Bank is used to store energy.
+
+![](../images/rendered_blocks/power_bank.png){ width="96" height="96" }
+
+## How to use
+Place the Power Bank and connect it to your grid with [Cables](../machines/cables.md). It takes in the surplus produced by your generators and hands it back when they cannot keep up, which is exactly what a [Solar Panel](../machines/solar-panel.md) base needs to survive the night. 
+
+## Stats
+
+- Tier 1 Capacity : 240 000 FE

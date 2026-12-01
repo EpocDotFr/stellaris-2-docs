@@ -14,11 +14,11 @@ The [Aliens](../mobs/alien.md) at the sphere already knew what it was. They have
 
 ## Carrying it
 
-A [Lunar Parasite](../mobs/parasite.md) latches on and puts it into you. So do the [Parasite Villagers](../mobs/parasite_villager.md), which is what is left of the colonists. So does the cloud the [thing in the deep lab](../mobs/heart_of_luna.md) leaves behind when it roars.
+A [Lunar Parasite](../mobs/parasite.md) latches on and puts it into you. So do the [Parasite Villagers](../mobs/parasite-villager.md), which is what is left of the colonists. So does the cloud the [thing in the deep lab](../mobs/heart-of-luna.md) leaves behind when it roars.
 
 It does not drain you steadily. It takes you **at random** - a point of health every few seconds, on no schedule you can read, for as long as it lasts. That is what makes it dangerous. An infection you caught at full health is an inconvenience. The same infection at three hearts, halfway up a cliff, is not. Treat it as a reason to turn back, never as a timer to sit out.
 
-Nothing native to the Moon can catch it. The parasites, the [Shadows](../mobs/luna_shadow.md), the [Crawlers](../mobs/star_crawler.md), the Aliens and both of the things that guard them are all immune. Only what came from Earth can be hollowed out.
+Nothing native to the Moon can catch it. The parasites, the [Shadows](../mobs/luna-shadow.md), the [Crawlers](../mobs/star-crawler.md), the Aliens and both of the things that guard them are all immune. Only what came from Earth can be hollowed out.
 
 ## Ending it
 

@@ -5,7 +5,7 @@ This is a Parasite. This creature lives on the Moon.
 [entity=stellaris:lunar_parasite scale=50 width=150]
 
 This alien is aggressive and will attach itself to you to inflict the infection. 
-It also hunts villagers, and a villager it latches onto is transformed into a [Parasite Villager](../mobs/parasite_villager.md). 
+It also hunts villagers, and a villager it latches onto is transformed into a [Parasite Villager](../mobs/parasite-villager.md). 
 
 Parasites spawn all over the Moon, but they are far more common underground than on the surface. 
 

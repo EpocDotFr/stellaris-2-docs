@@ -5,7 +5,7 @@ The Electrolyzer splits water into oxygen and hydrogen. It is the machine that k
 ![](../images/rendered_blocks/electrolyzer.png){ width="96" height="96" }
 
 ## How to use
-Place the electrolyzer and connect it to a power source. Then feed it water : either with a [Pipe](../machines/pipes.md) coming from a [Water Pump](../machines/water_pump.md), or by putting a water bucket or a [Fluid Cell](../items/fluid_cell.md) in the water input slot (the second slot). 
+Place the electrolyzer and connect it to a power source. Then feed it water : either with a [Pipe](../machines/pipes.md) coming from a [Water Pump](../machines/water-pump.md), or by putting a water bucket or a [Fluid Cell](../items/fluid-cell.md) in the water input slot (the second slot). 
 The machine then works on its own. Hydrogen comes out of the face on the machine's right, oxygen out of the face on its left, and both can also be drawn into a container through their own slot. 
 
 Send the oxygen to an [Oxygen Distributor](../machines/oxygen.md) to fill a sealed room with breathable air. 

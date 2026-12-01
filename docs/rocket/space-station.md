@@ -6,7 +6,7 @@ A Space Station is a structure you raise in orbit rather than build block by blo
 
 ## How to build one
 
-Open the Space Station Planner tab of the [Engineering Station](../machines/engineering_station.md) and pick the station you want. Its tooltip always lists what the plan asks for. 
+Open the Space Station Planner tab of the [Engineering Station](../machines/engineering-station.md) and pick the station you want. Its tooltip always lists what the plan asks for. 
 
 The grid holds nine things : the eight materials, and a Space Station Blueprint sitting among them. Press the button once to check the grid, and again to plan the station - the planned blueprint appears in the slot on the right, and the materials and the blank blueprint are spent. 
 
@@ -14,4 +14,4 @@ Then carry the planned blueprint up with you. Put it **anywhere in your [Rocket]
 
 Stations come with an [Antenna](../machines/antenna.md) already built in, so once yours is up it becomes a landing waypoint you can fly back to. 
 
-Orbit has no air and almost no gravity, so before you move in, bring an [Oxygen Distributor](../machines/oxygen.md) to make it breathable and a [Gravity Manipulator](../machines/gravity_manipulator.md) to make it walkable.
+Orbit has no air and almost no gravity, so before you move in, bring an [Oxygen Distributor](../machines/oxygen.md) to make it breathable and a [Gravity Manipulator](../machines/gravity-manipulator.md) to make it walkable.

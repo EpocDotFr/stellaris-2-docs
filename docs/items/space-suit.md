@@ -17,7 +17,7 @@ You need to add **modules** to it.
 
 You also must wear **all four** for the suit to count. Three pieces protect you from nothing. (Imagine going to the moon without a pants)
 
-The suit alone is not **enough either** : it is the oxygen stored in the helmet that you actually breathe. With a filled oxygen module you spend 1 mB per second in vacuum, and you can even breathe underwater. Refill the helmet at an [Oxygen Distributor](../machines/oxygen.md) or from a [Fluid Cell](../items/fluid_cell.md) of oxygen held in hand. 
+The suit alone is not **enough either** : it is the oxygen stored in the helmet that you actually breathe. With a filled oxygen module you spend 1 mB per second in vacuum, and you can even breathe underwater. Refill the helmet at an [Oxygen Distributor](../machines/oxygen.md) or from a [Fluid Cell](../items/fluid-cell.md) of oxygen held in hand. 
 
 Effort costs air. Sprinting burns oxygen twice as fast, and flying on the jets burns it four times as fast, so a long flight is paid for in air as well as fuel. 
 
@@ -27,15 +27,15 @@ Modules of the same kind replace each other, so installing a higher tier always 
 
 __**Modules**__
 
-Install modules at the [Engineering Station](../machines/engineering_station.md), in the Upgrade tab. Each module only fits one piece of the suit. 
+Install modules at the [Engineering Station](../machines/engineering-station.md), in the Upgrade tab. Each module only fits one piece of the suit. 
 
 ## Helmet
 
-- [Oxygen Module](../items/oxygen_module.md)
+- [Oxygen Module](../items/oxygen-module.md)
 - Oil Finder module, three tiers : scans 5 x 5, 3 x 3 or 1 x 1 chunks around you and shows the total [Oil](../items/oil.md) on screen. A wider scan drains the helmet's energy faster, a narrower one tells you precisely which chunk to drill. 
 - Night Vision module : see in the dark. It runs off the helmet's battery, so it competes with the Oil Finder for power and switches itself off when the battery is flat. 
 
-Charge the helmet by placing it in the output slot of a [Power Bank](../machines/power_bank.md). 
+Charge the helmet by placing it in the output slot of a [Power Bank](../machines/power-bank.md). 
 
 ## Chestplate
 

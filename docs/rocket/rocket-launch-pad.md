@@ -10,7 +10,7 @@ To place a rocket, right-click the center of the pad with the [Rocket](../rocket
 
 The pad accepts two upgrades, both installed by right-clicking the center of the pad with the item in hand : 
 
-- [Launch Pad Towers](../rocket/launch_pad_towers.md). 
+- [Launch Pad Towers](../rocket/launch-pad-towers.md). 
 - An [Antenna](../machines/antenna.md), which registers the pad as a landing waypoint. 
 
-A [Cargo Unloader](../machines/cargo_unloader.md) placed next to the pad will empty the lander for you when a flight comes home.
+A [Cargo Unloader](../machines/cargo-unloader.md) placed next to the pad will empty the lander for you when a flight comes home.

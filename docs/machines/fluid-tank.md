@@ -5,7 +5,7 @@ The Fluid Tank is used to store any kind of fluid.
 ![](../images/rendered_blocks/fluid_tank.png){ width="96" height="96" }
 
 ## How to use
-Place the Fluid Tank. Now you can connect [Pipes](../machines/pipes.md) to it to input and output fluids, or fill and empty it with a bucket or a [Fluid Cell](../items/fluid_cell.md). 
+Place the Fluid Tank. Now you can connect [Pipes](../machines/pipes.md) to it to input and output fluids, or fill and empty it with a bucket or a [Fluid Cell](../items/fluid-cell.md). 
 One tank holds one kind of fluid at a time. 
 
 ## Stats
