@@ -2,11 +2,7 @@
 
 Diesel and Fuel are the two refined products of the oil chain. One powers your base, the other powers your rocket.
 
-[item=stellaris:diesel_bucket]
-
 The chain starts with [Oil](../items/oil.md), which you locate with the [Oil Finder](../items/oil-finder.md) and extract using a [Pumpjack](../machines/pumpjack.md).
-
-[item=stellaris:fuel_bucket]
 
 The [Fuel Refinery](../machines/fuel-refinery.md) then splits oil into both at once : every 10 mB of oil becomes 5 mB of Fuel and 5 mB of Diesel. 
 

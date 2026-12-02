@@ -2,8 +2,6 @@
 
 The Antenna is a powerful machine that acts like a waypoint in space. A rocket can pick a registered antenna as its landing spot instead of dropping you somewhere random.
 
-[item=stellaris:antenna scale=5]
-
 ## How to install
 
 Build a full [Rocket Launch Pad](../rocket/rocket-launch-pad.md), then right-click the **center** block of the pad with the antenna in hand. The antenna is buried in the block directly under the center of the pad, so that block has to be something soft : dirt, sand, air, water, moon sand or moon stone. If it is stone or a building block, the game tells you the spot is obstructed and nothing happens. 

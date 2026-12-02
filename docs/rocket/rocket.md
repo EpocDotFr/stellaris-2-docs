@@ -2,8 +2,6 @@
 
 The rocket is the whole point of Stellaris. It is what turns a base into a space program.
 
-[item=stellaris:rocket]
-
 ## Building one
 
 Assemble it in the Rocket Station tab of the [Engineering Station](../machines/engineering-station.md) : a Rocket Nose Cone on top, [Titanium](../items/titanium.md) ingots for the hull, four Rocket Fins and a Rocket Engine at the bottom. 

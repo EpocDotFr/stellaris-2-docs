@@ -2,8 +2,6 @@
 
 The Rover is a drivable vehicle built for exploring the surface of other planets.
 
-[item=stellaris:rover]
-
 Craft it at a crafting table from iron ingots, a cable, an empty bucket, [Titanium](../items/titanium.md) ingots and redstone dust. 
 
 Place it down, hop in and drive across hostile terrain in comfort, with room for a second passenger. It runs on [Diesel](../items/diesel.md) : drop a diesel bucket or a [Fluid Cell](../items/fluid-cell.md) in its fuel slot to refill the tank. 

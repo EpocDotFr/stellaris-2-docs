@@ -2,8 +2,6 @@
 
 The Friends List keeps track of the players you trust.
 
-[item=stellaris:friends_list]
-
 Right-click on a player to add them to your friends list. 
 If you are already friends with that player, right-clicking them again removes them from the list. 
 

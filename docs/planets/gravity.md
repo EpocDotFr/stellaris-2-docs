@@ -2,8 +2,6 @@
 
 Gravity is not the same everywhere, and it is one of the first things you will notice when you step off the lander.
 
-[item=stellaris:gravity_manipulator]
-
 Each world pulls with its own strength, given in m/s² : 
 
 - [Earth](../planets/earth.md) : 9.81 

@@ -2,8 +2,6 @@
 
 The Tablet is the companion The Stellar Company hands to every astronaut. You are reading this page on one right now!
 
-[item=stellaris:tablet]
-
 ## How to use
 
 - Right-click with the tablet in hand to open it. 

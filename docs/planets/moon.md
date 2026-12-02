@@ -2,8 +2,6 @@
 
 The Moon, the Lady of the Night, is the only natural satellite of the Earth. For thousands of years, people have dreamed of setting foot there. And we did!
 
-[item=stellaris:moon_globe]
-
 The [gravity](../planets/gravity.md) of the Moon is 1.62 m/s², which is about 6 times less than on Earth. The Moon has no atmosphere, and its surface temperature varies from +123 degrees Celsius during the day to -233 degrees Celsius at night.
 
 Former space companies describes the Moon as lifeless and barren, but our astronauts have discovered that the Moon is full of resources and life... But not the nice kind of life.

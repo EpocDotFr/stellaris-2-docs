@@ -2,11 +2,7 @@
 
 Titanium is the backbone of space travel.
 
-[item=stellaris:titanium_ingot]
-
 Its hardness allows the [rocket](../rocket/rocket.md) to survive the extreme temperatures of space travel, and nearly every machine manufactured by The Stellar Company needs some.
-
-[item=stellaris:titanium_ore]
 
 Titanium ore is found on **both Earth and the Moon**, below y = 32. On Earth it also appears in its deepslate form. Mine it for Raw Titanium, then smelt or blast it into an ingot. 
 Nuggets, blocks, plating blocks, slabs, stairs and pillars all exist, and eight Titanium Plating Blocks in a ring make a [Rocket Launch Pad](../rocket/rocket-launch-pad.md). 

@@ -2,8 +2,6 @@
 
 It did not begin on the Moon. It arrived.
 
-[item=stellaris:parasite]
-
 A meteor came down harder than the models predicted, and the rock stayed warm for days afterwards. When the survey team cracked it open they found threads of something organic laced through the mineral - not fossils, because they moved when the lamp warmed them. Doctor Vey called them dormant spores. She was right, and by the time anyone acted on it the rock had already been carried inside.
 
 In the colony it looked like nothing at all. A strange fever. Pale skin, aching joints, a far-off look. The clinic called it cabin sickness.

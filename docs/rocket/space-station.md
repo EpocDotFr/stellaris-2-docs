@@ -2,8 +2,6 @@
 
 A Space Station is a structure you raise in orbit rather than build block by block.
 
-[item=stellaris:space_station_blueprint]
-
 ## How to build one
 
 Open the Space Station Planner tab of the [Engineering Station](../machines/engineering-station.md) and pick the station you want. Its tooltip always lists what the plan asks for. 

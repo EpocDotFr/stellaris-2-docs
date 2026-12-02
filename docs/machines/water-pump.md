@@ -2,8 +2,6 @@
 
 The Water Pump draws water from the world and feeds it into your fluid network.
 
-[item=stellaris:water_pump scale=5]
-
 ## How to use
 Place the pump **directly on top of a water source block**, and power it. Nothing else works : a water block next to the pump or one block lower will be ignored. 
 

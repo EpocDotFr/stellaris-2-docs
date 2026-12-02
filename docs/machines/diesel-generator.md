@@ -2,8 +2,6 @@
 
 The Diesel Generator produces energy by burning diesel. It is the strongest generator of the mod.
 
-[item=stellaris:diesel_generator scale=5]
-
 Feed it [Diesel](../items/diesel.md) through a [Pipe](../machines/pipes.md), a bucket or a [Fluid Cell](../items/fluid-cell.md) in its input slot, and it will generate a steady supply of energy for your machines. 
 Diesel is refined from [Oil](../items/oil.md) in the [Fuel Refinery](../machines/fuel-refinery.md). 
 

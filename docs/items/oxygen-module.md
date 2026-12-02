@@ -2,8 +2,6 @@
 
 This is the **most** important module in all the galaxy ! Oxygen is the only thing that keeps you alive in space, and this module is the only way to breath it.t.
 
-[item=stellaris:space_suit_oxygen_module_tier_1]
-
 Every second, a normal player breathes **1 mB** of oxygen.
 
 Having the oxygen module has a lot of advantages like being able to breathe in vacuum, underwater, and in any other place where there is no oxygen.

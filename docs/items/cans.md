@@ -2,8 +2,6 @@
 
 Cans are used to store food. You fill them with the [Vacuumator](../machines/vacuumator.md).
 
-[item=stellaris:big_lime_can]
-
 Cans are the only way to eat in space. On a planet without a breathable atmosphere, no ordinary food can be swallowed at all. 
 
 ## How to eat a can

@@ -2,8 +2,6 @@
 
 Every world you can reach has its own gravity, its own atmosphere and its own weather. Check them on the Planets application of your [Tablet](../items/tablet.md) before you take off.
 
-[item=stellaris:rocket_nose_cone]
-
 ## Earth
 
 Gravity 9.81. It has oxygen, so you can breathe, eat, farm and light fires freely. 
