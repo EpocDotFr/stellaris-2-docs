@@ -22,7 +22,7 @@ Install modules at the [Engineering Station](../machines/engineering-station.md)
 
 Note that the tank only holds one kind of fuel at a time. **Empty it** before switching motors.
 
-Stats : 
+## Stats
 
 - Base Tank : 3 000 mB of Diesel
 - Consumption : 1 mB every 25 blocks driven 

@@ -19,7 +19,7 @@ After a big attack it needs a moment to recover. That window is when you strike.
 
 - Lunar Crawler Spike Cluster 
 
-Stats : 
+## Stats
 
 - Health : 26.0 
 - Speed : 0.27 

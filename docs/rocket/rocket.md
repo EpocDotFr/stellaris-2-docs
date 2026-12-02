@@ -22,7 +22,7 @@ Landing is done by a [Lander](../rocket/lander.md), which brings you and your wh
 
 The rocket accepts modules, installed in the Upgrade tab of the Engineering Station. See [Rocket Modules](../rocket/rocket-modules.md). 
 
-Stats : 
+## Stats
 
 - Tank Capacity : 3 000 mB 
 - Fuel per Launch : 1 000 mB 

@@ -10,7 +10,7 @@ Hold it and right-click while wearing a [Space Suit](../items/space-suit.md) and
 
 Filled with water, it is also the easiest way to eat [Cans](../items/cans.md) : keep it anywhere in your inventory. 
 
-Stats : 
+## Stats
 
 - Capacity : 3 000 mB 
 

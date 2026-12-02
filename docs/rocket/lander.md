@@ -10,7 +10,7 @@ You start the descent sitting inside it, together with your rocket, its fuel and
 
 After the landing the lander stays on the ground as a container holding the rocket and your cargo. Empty it by hand, or let a [Cargo Unloader](../machines/cargo-unloader.md) placed nearby pull everything out for you. We really recommend you to take back your rocket if you want to <abbr title="I want to go Back Home.">go back home</abbr>.
 
-Stats : 
+## Stats
 
 - Inventory : 30 slots 
 - Explosion Power : 10, unless an autopilot is installed

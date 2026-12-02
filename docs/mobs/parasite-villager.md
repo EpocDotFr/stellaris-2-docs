@@ -16,7 +16,7 @@ Finishing them off quickly is safer than leaving them injured.
 
 They do not spawn randomly on the Moon : you will meet them inside Moon villages and other lunar structures. 
 
-Stats : 
+## Stats
 
 - Health : 26.0 
 - Speed : 0.28 

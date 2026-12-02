@@ -14,7 +14,7 @@ Parasites spawn all over the Moon, but they are far more common underground than
 - A Parasite, only when you kill it yourself. Store those in a Pathogen Storage Cell to research the [Vaccine](../items/vaccine.md). 
 - A Lunar Parasite Tooth, 20% of the time. 
 
-Stats : 
+## Stats
 
 - Health : 8.0 
 - Speed : 0.24 

@@ -10,7 +10,7 @@ It winds up before striking, so watch its posture and step out of range.
 
 It only spawns in the forest biomes of the Moon, and the light level does not stop it : torches will not keep it away. 
 
-Stats : 
+## Stats
 
 - Health : 34.0 
 - Speed : 0.26 

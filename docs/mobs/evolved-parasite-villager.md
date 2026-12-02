@@ -20,7 +20,7 @@ It has three attack variants, and all of them apply Weakness and the infection :
 
 Only a [Vaccine](../items/vaccine.md) makes you immune to all of it. 
 
-Stats : 
+## Stats
 
 - Health : 44.0 
 - Speed : 0.31 

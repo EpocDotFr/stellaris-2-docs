@@ -10,7 +10,7 @@ Their trades are their own : each profession has its own alien trade tables, so 
 They are passive and will not attack you, they breed like villagers, and they never call an iron golem for help. 
 They also do not need oxygen and cannot catch the infection. 
 
-Stats : 
+## Stats
 
 - Health : 20.0 
 - Speed : 0.5 
