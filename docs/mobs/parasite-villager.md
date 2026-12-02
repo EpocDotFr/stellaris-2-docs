@@ -2,8 +2,6 @@
 
 This is a Parasite Villager. Scientists have discovered that the [parasite](../mobs/parasite.md) transforms regular villagers into this creature.
 
-[entity=stellaris:parasite_affected_villager scale=25 width=150 height=100]
-
 It never hunts on its own : it only <abbr title="Like The Empire">strikes back</abbr> at whoever hurts it first. 
 Every hit it lands infects you for 16 seconds and slows you down for 4 seconds. 
 

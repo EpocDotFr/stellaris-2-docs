@@ -2,8 +2,6 @@
 
 This is an Evolved Parasite Villager. It is the evolved form of the [Parasite Villager](../mobs/parasite-villager.md).
 
-[entity=stellaris:parasite_affected_villager_evolved scale=25 width=150 height=100]
-
 Unlike its earlier form, this one hunts. It actively chases players, villagers and iron golems. 
 
 ## Infection aura

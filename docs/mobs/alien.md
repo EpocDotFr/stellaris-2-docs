@@ -2,8 +2,6 @@
 
 The Alien is an intelligent and peaceful creature encountered during space exploration.
 
-[entity=stellaris:alien scale=30 width=150 height=100]
-
 Aliens take on a biome-appropriate type and one of thirteen professions, so they are always ready to trade with you - even without a job-site block nearby. 
 Their trades are their own : each profession has its own alien trade tables, so do not expect the deals you know from Earth. 
 

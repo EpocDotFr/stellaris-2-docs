@@ -2,8 +2,6 @@
 
 The deep lab was meant to be a refuge. When the surface fell, the survivors dug down and sealed the tunnels behind them - and never understood that the [Infection](../mobs/infection.md) had come down with them, in someone's blood.
 
-[entity=stellaris:heart_of_luna scale=18 width=150 height=100]
-
 Something at the bottom of that complex has been feeding ever since.
 
 The smaller parasites answer to it. They do not hunt for themselves; they bring it warmth. It has grown swollen with every colonist it took, and it does not move much, because it does not need to. Everything in those tunnels is already part of it.

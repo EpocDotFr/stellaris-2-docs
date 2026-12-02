@@ -16,6 +16,7 @@ items_icon_only_regex = re.compile(r'\[item=[^\]]*\bonlyIcon\b[^\]]*\]')
 extra_lines_regex = re.compile(r'\n{3,}')
 tooltips_regex = re.compile(r'\[tl=(?P<key>[^]]+)](?P<text>.+?)\[tl]')
 items_regex = re.compile(r'\[item=[^\]]*\]')
+entities_regex = re.compile(r'\[entity=[^\]]*\]')
 
 translations = {}
 
@@ -124,6 +125,7 @@ def run() -> None:
         content = items_icon_only_regex.sub('', content)
         content = tooltips_regex.sub(replace_tooltip, content)
         content = items_regex.sub('', content)
+        content = entities_regex.sub('', content)
         content = extra_lines_regex.sub('\n\n', content)
 
         with open(str(dest_filename).replace('_', '-'), 'w') as f:
