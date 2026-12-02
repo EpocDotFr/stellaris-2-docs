@@ -18,7 +18,7 @@ repo_name = "EpocDotFr/stellaris-2-docs"
 [project.theme]
 # variant = "classic"
 # custom_dir = "overrides"
-# favicon = "images/favicon.png"
+favicon = "images/favicon.png"
 language = "en"
 features = [
   "announce.dismiss",
@@ -49,7 +49,7 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+logo = "images/logo.svg"
 
 # [project.theme.icon]
 # logo = "lucide/smile"
