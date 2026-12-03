@@ -19,7 +19,7 @@ accessible in-game.
 
 ### Generating the docs
 
-Extract and transform the documentation from the mod's files.
+Extract and transform the documentation from the mod's files:
 
 ```shell
 pipenv run generate
@@ -27,13 +27,13 @@ pipenv run generate
 
 ### Building the docs
 
-Actually build the documentation from the generated files:
+Build the documentation from the generated files:
 
 ```shell
 pipenv run zensical build
 ```
 
-Alternatively, serving the docs locally with autoreload on change:
+Alternatively, serve the docs locally with auto-reload on changes:
 
 ```shell
 pipenv run zensical serve
@@ -41,4 +41,5 @@ pipenv run zensical serve
 
 ## Credits
 
-  - Stellaris 2 (including documentation contents) by [st0x0ef](https://github.com/st0x0ef) and [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License)
+  - Stellaris 2 (including documentation content) by [st0x0ef](https://github.com/st0x0ef) and [contributors](https://github.com/st0x0ef/stellaris-2.0/graphs/contributors) (MIT License)
+  - This project by [Maxime "Epoc" Gross](https://epoc.fr) (MIT License)
