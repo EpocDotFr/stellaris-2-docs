@@ -3,9 +3,9 @@ use_directory_urls = false
 site_url = "https://epocdotfr.github.io/stellaris-2-docs/"
 site_name = "Stellaris 2 documentation"
 site_description = "Because docs of the Minecraft mod Stellaris 2 should not solely be accessible in-game"
-site_author = "Maxime 'Epoc' Gross, st0x0ef and contributors"
+site_author = "Maxime “Epoc“ Gross, st0x0ef and contributors"
 
-copyright = "Stellaris 2 and documentation content &copy; <a href=\"https://github.com/st0x0ef\">st0x0ef</a> and <a href=\"https://github.com/st0x0ef/stellaris-2.0/graphs/contributors\">contributors</a> (MIT License); this site (<a href=\"https://github.com/EpocDotFr/stellaris-2-docs\">source</a>) &copy; <a href=\"https://epoc.fr/\">Maxime 'Epoc' Gross</a> (MIT License)"
+copyright = "Stellaris 2 and documentation content &copy; <a href=\"https://github.com/st0x0ef\">st0x0ef</a> and <a href=\"https://github.com/st0x0ef/stellaris-2.0/graphs/contributors\">contributors</a> (MIT License); this site (<a href=\"https://github.com/EpocDotFr/stellaris-2-docs\">source</a>) &copy; <a href=\"https://epoc.fr/\">Maxime “Epoc“ Gross</a> (MIT License)"
 
 # repo_url = "https://github.com/EpocDotFr/stellaris-2-docs"
 # repo_name = "EpocDotFr/stellaris-2-docs"
