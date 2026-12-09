@@ -114,3 +114,5 @@ pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
 
 [project.plugins.glightbox]
+
+[project.plugins.minify]
